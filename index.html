@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KALYRA</title>
+<meta name="description" content="KALYRA – calorie, meal, water, weight and fasting tracker. Privacy policy, terms of use and account deletion.">
+<style>
+:root{--bg:#F7F8F3;--card:#FFFFFF;--ink:#1F2A24;--muted:#5D6B62;--brand:#2F8F5B;--line:#E3E7DD;--ph:#FFF4C2;--phb:#F0D77E}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+header{background:var(--brand);color:#fff;padding:14px 18px}
+header .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}
+.brand{font-weight:800;letter-spacing:.08em;color:#fff;text-decoration:none;font-size:18px}
+nav.docs a{color:#fff;text-decoration:none;margin-right:14px;font-size:14px;opacity:.9}
+nav.docs a.on{text-decoration:underline;opacity:1}
+.wrap{max-width:820px;margin:0 auto}
+.langs{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0}
+.langs a{font-size:14px;padding:5px 12px;border-radius:999px;border:1px solid var(--phb);background:var(--ph);color:var(--ink);text-decoration:none}
+.langs a.on{background:var(--brand);border-color:var(--brand);color:#fff}
+main{padding:0 16px 40px}
+article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 20px;margin-top:16px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+h2{font-size:18px;margin:26px 0 6px}
+.meta{color:var(--muted);font-size:14px;margin-top:0}
+.lead{font-size:18px}
+ul{padding-left:22px}li{margin:4px 0}
+a{color:var(--brand)}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{background:#F1F4EC}
+.ph{background:var(--ph);border:1px dashed var(--phb);padding:0 4px;border-radius:4px;font-weight:600}
+.links{list-style:none;padding:0}.links li{margin:10px 0}.links a{font-size:18px;font-weight:600}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:10px 16px 30px}
+.js article[data-lang]{display:none}.js article[data-lang].show{display:block}
+</style>
+<script>
+(function(){var d=document.documentElement;d.className+=' js';
+var L=['tr','en','de','es','fr'];function pick(){var q=(location.hash||'').replace('#','');if(L.indexOf(q)>=0)return q;
+try{var s=localStorage.getItem('kalyraLang');if(L.indexOf(s)>=0)return s}catch(e){}
+var n=(navigator.languages||[navigator.language||'en']);for(var i=0;i<n.length;i++){var c=(n[i]||'').slice(0,2).toLowerCase();if(L.indexOf(c)>=0)return c}return 'en'}
+function show(l){d.lang=l;var a=document.querySelectorAll('article[data-lang]');for(var i=0;i<a.length;i++)a[i].classList.toggle('show',a[i].getAttribute('data-lang')===l);
+var b=document.querySelectorAll('.langs a');for(var j=0;j<b.length;j++)b[j].classList.toggle('on',b[j].getAttribute('data-l')===l);
+var t=document.querySelectorAll('[data-t]');for(var k=0;k<t.length;k++){var v=t[k].getAttribute('data-'+l);if(v)t[k].textContent=v}
+var n=document.querySelectorAll('nav.docs a');for(var m=0;m<n.length;m++){var h=n[m].getAttribute('href').split('#')[0];n[m].setAttribute('href',h+'#'+l)}}
+document.addEventListener('DOMContentLoaded',function(){show(pick());
+var b=document.querySelectorAll('.langs a');for(var j=0;j<b.length;j++)b[j].addEventListener('click',function(e){var l=this.getAttribute('data-l');try{localStorage.setItem('kalyraLang',l)}catch(x){}show(l)})});
+window.addEventListener('hashchange',function(){show(pick())});})();
+</script>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="index.html">KALYRA</a><nav class="docs"><a href="index.html" data-t data-tr="Ana sayfa" data-en="Home" data-de="Start" data-es="Inicio" data-fr="Accueil" class=on>Home</a><a href="privacy.html" data-t data-tr="Gizlilik" data-en="Privacy" data-de="Datenschutz" data-es="Privacidad" data-fr="Confidentialité">Privacy</a><a href="terms.html" data-t data-tr="Kullanım şartları" data-en="Terms" data-de="Nutzungsbedingungen" data-es="Condiciones" data-fr="Conditions">Terms</a><a href="delete-account.html" data-t data-tr="Hesap silme" data-en="Delete account" data-de="Konto löschen" data-es="Eliminar cuenta" data-fr="Supprimer le compte">Delete account</a></nav></div></header>
+<main><div class="wrap">
+<div class="langs"><a href="#tr" data-l="tr" lang="tr">Türkçe</a><a href="#en" data-l="en" lang="en">English</a><a href="#de" data-l="de" lang="de">Deutsch</a><a href="#es" data-l="es" lang="es">Español</a><a href="#fr" data-l="fr" lang="fr">Français</a></div>
+<article data-lang="tr" lang="tr">
+<h1>KALYRA</h1>
+<p class="lead">Kalori, öğün, su, kilo ve oruç takibi; fotoğrafla yemek tanıma ve AI beslenme asistanı. Türkçe, İngilizce, Almanca, İspanyolca ve Fransızca.</p>
+<ul class="links">
+<li><a href="privacy.html">Gizlilik Politikası</a></li>
+<li><a href="terms.html">Kullanım Şartları</a></li>
+<li><a href="delete-account.html">Hesap ve veri silme</a></li>
+</ul>
+<h2>Destek</h2>
+<p>Sorular, sorunlar veya verilerinle ilgili talepler için: <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a></p>
+</article>
+<article data-lang="en" lang="en">
+<h1>KALYRA</h1>
+<p class="lead">Track calories, meals, water, weight and fasting; recognise meals from a photo and chat with an AI nutrition assistant. In Turkish, English, German, Spanish and French.</p>
+<ul class="links">
+<li><a href="privacy.html">Privacy Policy</a></li>
+<li><a href="terms.html">Terms of Use</a></li>
+<li><a href="delete-account.html">Account and data deletion</a></li>
+</ul>
+<h2>Support</h2>
+<p>Questions, problems or requests about your data: <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a></p>
+</article>
+<article data-lang="de" lang="de">
+<h1>KALYRA</h1>
+<p class="lead">Kalorien, Mahlzeiten, Wasser, Gewicht und Fasten erfassen; Mahlzeiten per Foto erkennen und mit einem KI-Ernährungsassistenten chatten. Auf Türkisch, Englisch, Deutsch, Spanisch und Französisch.</p>
+<ul class="links">
+<li><a href="privacy.html">Datenschutzerklärung</a></li>
+<li><a href="terms.html">Nutzungsbedingungen</a></li>
+<li><a href="delete-account.html">Konto- und Datenlöschung</a></li>
+</ul>
+<h2>Support</h2>
+<p>Fragen, Probleme oder Anfragen zu deinen Daten: <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a></p>
+</article>
+<article data-lang="es" lang="es">
+<h1>KALYRA</h1>
+<p class="lead">Registra calorías, comidas, agua, peso y ayuno; reconoce comidas por foto y chatea con un asistente de nutrición con IA. En turco, inglés, alemán, español y francés.</p>
+<ul class="links">
+<li><a href="privacy.html">Política de privacidad</a></li>
+<li><a href="terms.html">Condiciones de uso</a></li>
+<li><a href="delete-account.html">Eliminación de cuenta y datos</a></li>
+</ul>
+<h2>Soporte</h2>
+<p>Preguntas, problemas o solicitudes sobre tus datos: <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a></p>
+</article>
+<article data-lang="fr" lang="fr">
+<h1>KALYRA</h1>
+<p class="lead">Suis tes calories, repas, eau, poids et jeûnes ; reconnais tes repas en photo et discute avec un assistant nutrition IA. En turc, anglais, allemand, espagnol et français.</p>
+<ul class="links">
+<li><a href="privacy.html">Politique de confidentialité</a></li>
+<li><a href="terms.html">Conditions d’utilisation</a></li>
+<li><a href="delete-account.html">Suppression du compte et des données</a></li>
+</ul>
+<h2>Assistance</h2>
+<p>Questions, problèmes ou demandes concernant tes données : <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a></p>
+</article>
+</div></main>
+<footer><p data-t data-tr="Bu metin uygulamanın işleyişini açıklar; hukuki danışmanlık niteliği taşımaz." data-en="This text describes how the app works; it is not legal advice." data-de="Dieser Text beschreibt die Funktionsweise der App; er ist keine Rechtsberatung." data-es="Este texto describe el funcionamiento de la app; no es asesoramiento legal." data-fr="Ce texte décrit le fonctionnement de l’app ; il ne constitue pas un conseil juridique.">This text describes how the app works; it is not legal advice.</p><p>© 2026 KALYRA</p></footer>
+</body>
+</html>
