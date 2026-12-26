@@ -53,7 +53,7 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <div class="langs"><a href="#tr" data-l="tr" lang="tr">Türkçe</a><a href="#en" data-l="en" lang="en">English</a><a href="#de" data-l="de" lang="de">Deutsch</a><a href="#es" data-l="es" lang="es">Español</a><a href="#fr" data-l="fr" lang="fr">Français</a></div>
 <article data-lang="tr" lang="tr">
 <h1>KALYRA Gizlilik Politikası</h1>
-<p class="meta">Yürürlük tarihi: 11 Aralık 2026</p>
+<p class="meta">Yürürlük tarihi: 23 Aralık 2026</p>
 <p>Bu politika, KALYRA beslenme ve kalori takip uygulamasının (“uygulama”) hangi verileri işlediğini, neden işlediğini ve bu konudaki haklarını açıklar. Sorular ve talepler için: <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a>.</p>
 
 <h2>1. Kısaca</h2>
@@ -66,7 +66,9 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 </ul>
 
 <h2>2. Cihazında saklananlar</h2>
-<p>Profil bilgilerin (cinsiyet, yaş, boy, kilo, aktivite düzeyi, hedef), öğün, su, kilo, aktivite ve adım kayıtların, kendi eklediğin yiyecekler, oruç ve haftalık menü planların, son aramaların ve ayarların cihazında saklanır. Adımlar telefonunun kendi sensöründen okunur ve cihazda kalır. Bildirimler cihazda planlanır. Android’de bu veriler, cihazının sistem yedeğine (Google hesabı yedeği) dahil olabilir.</p>
+<p>Profil bilgilerin (cinsiyet, yaş, boy, kilo, aktivite düzeyi, hedef), öğün, su, kilo, aktivite ve adım kayıtların, kendi eklediğin yiyecekler, oruç ve haftalık menü planların, son aramaların ve ayarların cihazında saklanır. Adımlar telefonunun kendi sensöründen okunur ve cihazda kalır. Vücut ölçülerin de cihazında saklanır. İlerleme fotoğrafların yalnızca cihazında saklanır; KALYRA’nın bulut yedeğine girmez, sunucumuza veya yapay zekâya gönderilmez. Hatırlatma bildirimleri cihazda planlanır. Android’de bu veriler, cihazının sistem yedeğine (Google hesabı yedeği) dahil olabilir.</p>
+<p><strong>Apple Health ve Health Connect (isteğe bağlı):</strong> Bağlarsan KALYRA, iPhone’da Apple Health’ten, Android’de Health Connect’ten yalnızca adımlarını ve aktif kalorini okur; bu uygulamalara hiçbir şey yazmaz. Bu veriler yalnızca günlük hareketini uygulamada ve ana ekran widget’ında göstermek için kullanılır ve cihazında saklanır. Reklam için kullanılmaz, satılmaz; reklam ağlarına veya yapay zekâya gönderilmez. Bağlantıyı istediğin an KALYRA’dan kesebilir, izni sağlık uygulamasından geri alabilirsin.</p>
+<p><strong>Konum (rota takibi, isteğe bağlı):</strong> Yürüyüş veya koşu kaydı başlattığında, rotanı çizmek ve mesafe ile tempoyu hesaplamak için kesin konumun kullanılır. Konum yalnızca kayıt sürerken ve uygulama açıkken okunur; arka planda okunmaz. Rotaların cihazında saklanır; KALYRA’nın bulut yedeğine girmez, sunucumuza, yapay zekâya veya reklam ağlarına gönderilmez. Rotaları tek tek veya “Tüm verileri sil” ile silebilirsin. Konum iznini telefon ayarlarından istediğin an kapatabilirsin. Bu bölümlerdeki veriler, telefonunun kendi sistem yedeğine (Google veya iCloud) dahil olabilir.</p>
 
 <h2>3. Hesap ve giriş</h2>
 <p><strong>Anonim hesap:</strong> AI özellikleri ve Premium durumu için uygulama ilk açılışta Supabase üzerinde anonim bir kullanıcı kimliği oluşturur. Bu kimlik ad veya e-posta içermez.</p>
@@ -81,36 +83,46 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <p><strong>Çıkış:</strong> Çıkış yaptığında hesabın ve bulut yedeğin sunucuda kalır, telefondaki veriler temizlenir.</p>
 
 <h2>4. Bulut yedeği (isteğe bağlı)</h2>
-<p>Hesap oluşturduysan ve “Şimdi yedekle”ye basarsan, uygulama verilerinin bir kopyası (beslenme, kilo, su, aktivite kayıtları, profil ve ayarlar) sunucumuza gönderilir. Yedek otomatik alınmaz. Yedek, sunucuda kullanıcıya özel bir anahtarla AES-256-GCM yöntemiyle şifrelenerek saklanır; veritabanında düz metin olarak durmaz. Şifreleme anahtarı sunucumuzda tutulur; bu nedenle bu bir uçtan uca şifreleme değildir. Telefonun adım sensörü geçmişi yedeğe dahil değildir. Yeni bir yedek eskisinin yerine geçer. Hesabını sildiğinde yedek de silinir.</p>
+<p>Hesap oluşturduysan ve “Şimdi yedekle”ye basarsan ya da otomatik yedeği açarsan, uygulama verilerinin bir kopyası (beslenme, kilo, su, aktivite kayıtları, profil ve ayarlar) sunucumuza gönderilir. Otomatik yedek yalnızca sen onaylarsan açılır; açıkken kayıtların değiştikçe en fazla 6 saatte bir yedek alınır ve Profil → Hesap ve yedek bölümünden istediğin an kapatabilirsin. Yedek, sunucuda kullanıcıya özel bir anahtarla AES-256-GCM yöntemiyle şifrelenerek saklanır; veritabanında düz metin olarak durmaz. Şifreleme anahtarı sunucumuzda tutulur; bu nedenle bu bir uçtan uca şifreleme değildir. Telefonun adım sensörü geçmişi yedeğe dahil değildir. Yeni bir yedek eskisinin yerine geçer. Hesabını sildiğinde yedek de silinir. Apple ile giriş yaparsan Apple’ın verdiği bir yenileme anahtarını sunucumuzda şifreli saklarız; yalnızca hesabını sildiğinde Apple’daki giriş iznini iptal etmek için kullanılır ve hesabınla birlikte silinir.</p>
 
 <h2>5. AI özellikleri (OpenAI)</h2>
 <p>AI özelliklerini ilk kullandığında hangi verilerin gönderileceği gösterilir ve onayın istenir.</p>
 <p><strong>Fotoğrafla yemek analizi:</strong> Seçtiğin yemek fotoğrafı (küçültülmüş) ve uygulama dili, sunucumuz üzerinden OpenAI’a gönderilir. Amaç, yiyecekleri ve yaklaşık besin değerlerini tahmin etmektir. Sunucumuz fotoğrafı kaydetmez.</p>
-<p><strong>AI beslenme asistanı:</strong> Mesajların (son 16 mesaj) ve kısa konuşma notlarıyla birlikte şunlar gönderilir: günün tarihi ve saati; kalori, makro ve öğün hedeflerin; bugünkü öğünlerin (ad, miktar, değerler, saat); son 7 günün özeti; su, adım ve aktivite; mevcut, hedef ve başlangıç kilon, son 20 kilo ölçümün, hedef tarihin ve günlük enerji ihtiyacı tahmini; beslenme tercihin, alerjilerin ve sevmediklerin; sohbete aktardığın fotoğraf tahmini. Yaş, boy, cinsiyet ve adın ayrı alan olarak gönderilmez (mesajına yazarsan gider). Sunucumuz sohbet içeriğini kaydetmez.</p>
+<p><strong>AI beslenme asistanı:</strong> Mesajların (son 16 mesaj) ve kısa konuşma notlarıyla birlikte şunlar gönderilir: günün tarihi ve saati; kalori, makro ve öğün hedeflerin; bugünkü öğünlerin (ad, miktar, değerler, saat); son 7 günün özeti; su, adım ve aktivite; mevcut, hedef ve başlangıç kilon, son 20 kilo ölçümün, hedef tarihin ve günlük enerji ihtiyacı tahmini; beslenme tercihin, alerjilerin ve sevmediklerin; sohbete aktardığın fotoğraf tahmini; diyet planın, oruç saatlerin ve süren orucun; “Kişisel cevaplar” açıksa son 30 günün yeme alışkanlıkları özeti (sık yediğin yiyecekler, alışık olduğun öğün saatleri) ve KALYRA AI’nin hatırlamasını onayladığın notlar (sevdiklerin, sevmediklerin, besin alerjilerin, alışkanlıkların). Alışkanlık özeti her mesajda cihazında hesaplanır, eski günlüğünün tamamı gönderilmez. Notlar yalnızca sen onaylarsan eklenir; cihazında (bulut yedeği alırsan yedekte) saklanır ve Profil → “KALYRA AI’nin bildikleri” bölümünden görüp silebilir, kişisel cevapları kapatabilirsin. Yaş, boy, cinsiyet ve adın ayrı alan olarak gönderilmez (mesajına yazarsan gider). Sunucumuz sohbet içeriğini kaydetmez.</p>
 <p><strong>Yazarak kayıt:</strong> Yazarak öğün eklerken metin cihazda işlenir. Sesli giriş, klavyenin kendi dikte özelliğiyle yapılır; KALYRA mikrofonu kullanmaz.</p>
 <p>OpenAI bu verileri yanıt üretmek için işler ve kendi politikasına göre kötüye kullanım denetimi kayıtlarını varsayılan olarak 30 güne kadar saklar (yasa daha uzun süre gerektirmedikçe). Ayrıntılar: <a href="https://openai.com/policies/privacy-policy">OpenAI Gizlilik Politikası</a>.</p>
 
 <p><strong>AI yanıtını bildirme:</strong> AI asistanının bir yanıtının altındaki “Bildir”e basarsan yalnızca o yanıtın metni ve uygulama dili, anonim kullanıcı kimliğinle birlikte sunucumuza kaydedilir; kendi mesajların gönderilmez. Bildirimleri içerik denetimi için yalnızca geliştirici inceler. Bu kayıtlar hesabını sildiğinde silinir.</p>
-<h2>6. Yiyecek arama ve barkod</h2>
+<h2>6. Arkadaşlar ve yarışlar (isteğe bağlı)</h2>
+<p>Bu özellik yalnızca hesap oluşturan kullanıcılar içindir. Arkadaş profili kurarsan seçtiğin takma ad ve simge sunucumuza kaydedilir ve arkadaşların bunları görür. Arkadaşlık davet bağlantısı, 6 haneli kod veya QR kod ile kurulur; kullanıcı araması yoktur. Davet kodu 7 gün geçerlidir.</p>
+<p>Günlük özet paylaşımı varsayılan olarak kapalıdır. Açarsan bugün ve dün için şu özet sunucumuza gönderilir ve yalnızca arkadaşların görür: alınan kalori ve kalori hedefin (istersen yalnızca hedefe oranı), protein, su ve su hedefi, adım sayısı, o gün kayıt yapıp yapmadığın ve orucunu tamamlayıp tamamlamadığın. Kilo, boy, yaş, hedef kilo, öğün ve yiyecek adları, notlar ve AI sohbetleri asla paylaşılmaz. Bu özet sağlıkla ilgili veridir; açık onayınla paylaşılır ve paylaşımı istediğin an kapatabilirsin.</p>
+<p>Yarışlarda yalnızca günlük puanlar görünür; puanlar paylaşılan özetten sunucuda hesaplanır.</p>
+<p>Arkadaş gruplarında (3–6 kişi) grup üyeleri birbirinin takma adını, simgesini ve yarış puanlarını görür; üyeler birbirinin arkadaşı olmak zorunda değildir. Grup adı, üyelik ve günlük puanlar (gün başına 0 veya 1) sunucumuzda saklanır; puanlar en fazla yaklaşık 40 gün tutulur. Gruba yalnızca daveti kabul edersen katılırsın ve istediğin an ayrılabilirsin.</p>
+<p>Bir arkadaşından günlük özetini gizleyebilir, onu arkadaşlıktan çıkarabilir, engelleyebilir veya bildirebilirsin. Bildirimde seçtiğin neden ile iki kullanıcı kimliği kaydedilir ve yalnızca geliştirici tarafından incelenir.</p>
+<p>Davet bildirimleri: “Davet gelince haber ver”i açarsan telefonunun bildirim kimliği (push token) ve uygulama dilin sunucumuza kaydedilir. Bir yarış veya grup daveti geldiğinde, davetin kabul edildiğinde ya da grup yarışı başladığında gönderenin takma adını veya grubun adını içeren kısa bir bildirim Expo ile Apple veya Google’ın bildirim hizmeti üzerinden telefonuna iletilir. Bildirimde kalori, kilo veya öğün bilgisi bulunmaz. Kapattığında veya çıkış yaptığında bildirim kimliğin silinir.</p>
+
+<h2>7. Yiyecek arama ve barkod</h2>
 <p>Aradığın metin veya okuttuğun barkod sunucumuza, oradan Open Food Facts ve USDA FoodData Central veritabanlarına gönderilir; hesap kimliğin bu hizmetlere iletilmez. Ürün görselleri cihazın tarafından doğrudan Open Food Facts sunucularından yüklenir; bu sırada IP adresin gibi bağlantı bilgileri o sunuculara ulaşır.</p>
 
-<h2>7. Abonelik (Premium)</h2>
+<h2>8. Abonelik (Premium)</h2>
 <p>Satın almalar Apple App Store veya Google Play üzerinden yapılır; ödeme bilgilerini biz görmeyiz. Abonelik durumu RevenueCat ile yönetilir: RevenueCat’e anonim kullanıcı kimliğin iletilir; RevenueCat satın alma geçmişini, yerel ayar ve para birimi bilgisini işler. Uygulama RevenueCat’e ad, e-posta veya reklam kimliği göndermez. Ayrıntılar: <a href="https://www.revenuecat.com/privacy">RevenueCat Gizlilik Politikası</a>.</p>
 
-<h2>8. Reklamlar (Google AdMob)</h2>
+<h2>9. Reklamlar (Google AdMob)</h2>
 <p>Ücretsiz sürümde Google AdMob reklamları gösterilir. AdMob; reklam kimliği (cihazın izin veriyorsa), IP adresi, cihaz ve kullanım bilgileri gibi verileri reklam sunmak ve ölçmek için toplayabilir. Gerekli bölgelerde (ör. AB/AEA ve Birleşik Krallık) reklamlar yüklenmeden önce onayın istenir; tercihini Profil → “Reklam gizlilik seçenekleri” ile değiştirebilirsin. Uygulamamız reklam isteklerine beslenme veya sağlık verisi eklemez. Premium kullanıcılara reklam gösterilmez. Ayrıntılar: <a href="https://policies.google.com/technologies/partner-sites">Google’ın iş ortaklarının uygulamalarından gelen verileri kullanması</a>.</p>
 
-<h2>9. Sunucumuzda tutulanlar ve saklama süreleri</h2>
+<h2>10. Sunucumuzda tutulanlar ve saklama süreleri</h2>
 <ul>
 <li>Anonim kullanıcı kimliği ve (varsa) bağlı e-posta / giriş kimlikleri: hesabını silene kadar.</li>
 <li>Premium durumu (bitiş tarihi ve kaynağı) ve aylık AI kullanım sayıları: hesabını silene kadar.</li>
 <li>Kötüye kullanımı önlemek için istek zaman kayıtları: bir saatten eski olanlar, aynı özelliği tekrar kullandığında silinir; aksi halde hesap silinene kadar kalır.</li>
 <li>Şifreli bulut yedeği (varsa): yedeği veya hesabını silene kadar.</li>
+<li>Arkadaş profili, arkadaşlıklar, engellemeler ve yarışlar: sen silene veya hesabını silene kadar. Günlük özetler: en fazla 9 gün (süren bir yarışın günleri yarış bitene kadar); paylaşımı kapatınca silinir. Davet kodları: 7 gün geçerli.</li>
+<li>Bildirim kimliği (davet bildirimleri açıksa): kapatana, çıkış yapana veya hesabını silene kadar. Gönderilen davet bildirimlerinin kaydı (içerik olmadan): en fazla yaklaşık 40 gün.</li>
 <li>Barındırma sağlayıcısının teknik kayıtları (ör. IP adresi): sağlayıcının planına bağlı olarak kısa süre.</li>
 </ul>
 <p>Sunucu ve veritabanımız Supabase’in AB bölgesinde (Frankfurt, Almanya) barındırılır.</p>
 
-<h2>10. Hizmet sağlayıcılar ve yurt dışı aktarım</h2>
+<h2>11. Hizmet sağlayıcılar ve yurt dışı aktarım</h2>
 <table>
 <tr><th>Sağlayıcı</th><th>Amaç</th></tr>
 <tr><td>Supabase</td><td>Sunucu, veritabanı, giriş, e-posta kodu (AB, Frankfurt)</td></tr>
@@ -118,34 +130,35 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <tr><td>RevenueCat</td><td>Abonelik yönetimi</td></tr>
 <tr><td>Apple, Google</td><td>Uygulama mağazası, ödeme, isteğe bağlı giriş</td></tr>
 <tr><td>Google AdMob</td><td>Ücretsiz sürümde reklam</td></tr>
+<tr><td>Expo</td><td>Davet bildirimlerinin iletilmesi</td></tr>
 <tr><td>Open Food Facts, USDA</td><td>Yiyecek ve barkod veritabanı</td></tr>
 </table>
-<p>OpenAI, RevenueCat, Google ve Apple’ın sunucuları ABD dahil Türkiye ve AB dışındaki ülkelerde bulunabilir. Bu sağlayıcılara yalnızca yukarıda açıklanan özellikleri sağlamak için gereken veriler gönderilir.</p>
+<p>OpenAI, RevenueCat, Expo, Google ve Apple’ın sunucuları ABD dahil Türkiye ve AB dışındaki ülkelerde bulunabilir. Bu sağlayıcılara yalnızca yukarıda açıklanan özellikleri sağlamak için gereken veriler gönderilir.</p>
 
-<h2>11. Verilerini satmayız</h2>
+<h2>12. Verilerini satmayız</h2>
 <p>Kişisel verilerini satmayız veya kiralamayız. Beslenme, kilo ve sağlık verilerini reklam ya da profil çıkarma amacıyla kullanmayız.</p>
 
-<h2>12. Silme</h2>
+<h2>13. Silme</h2>
 <p>Profil → “Hesabımı ve verilerimi sil” ile sunucudaki hesabın ve ona bağlı tüm kayıtlar (Premium kaydı, kullanım sayıları, istek kayıtları, bulut yedeği, bağlı e-posta ve giriş kimlikleri) ile cihazındaki veriler silinir. OpenAI, RevenueCat, uygulama mağazaları ve reklam sağlayıcısında tutulan kayıtlar bu işlemle silinmez; kendi saklama sürelerine tabidir. Hesabı silmek mağaza aboneliğini iptal etmez; aboneliği mağaza ayarlarından ayrıca iptal etmelisin. Uygulamaya erişemiyorsan: <a href="delete-account.html">hesap silme sayfası</a>.</p>
 
-<h2>13. Hakların</h2>
+<h2>14. Hakların</h2>
 <p>Bulunduğun yerin hukukuna göre (ör. Türkiye’de KVKK, AB’de GDPR) verilerine erişme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme ve onayını geri çekme hakların vardır. Verilerinin çoğu yalnızca cihazında olduğundan bunları uygulamadan doğrudan görebilir, düzenleyebilir ve silebilirsin. AI onayını geri çekmek için AI özelliklerini kullanmayı bırakabilirsin; reklam tercihini Profil’den değiştirebilirsin. Diğer talepler için <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a> adresine yaz; yasal süreler içinde (KVKK’da 30 gün, GDPR’da bir ay) yanıt veririz. Ayrıca bulunduğun ülkenin veri koruma otoritesine şikâyette bulunabilirsin.</p>
 
-<h2>14. Güvenlik</h2>
+<h2>15. Güvenlik</h2>
 <p>Uygulama ile sunucumuz arasındaki trafik HTTPS ile şifrelenir. Gizli anahtarlar yalnızca sunucuda tutulur. Sunucu tabloları satır düzeyinde erişim kurallarıyla korunur. Hiçbir sistem tamamen güvenli değildir; bir ihlal olursa yasaların gerektirdiği şekilde bildirimde bulunuruz.</p>
 
-<h2>15. Yaş sınırı</h2>
+<h2>16. Yaş sınırı</h2>
 <p>KALYRA 18 yaş ve üzeri kullanıcılar içindir. Çocuklardan bilerek veri toplamayız.</p>
 
-<h2>16. Değişiklikler</h2>
+<h2>17. Değişiklikler</h2>
 <p>Bu politikayı güncelleyebiliriz. Önemli değişiklikleri uygulama içinde veya bu sayfada duyururuz; yürürlük tarihi en üstte yazar.</p>
 
-<h2>17. İletişim</h2>
+<h2>18. İletişim</h2>
 <p><a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a></p>
 </article>
 <article data-lang="en" lang="en">
 <h1>KALYRA Privacy Policy</h1>
-<p class="meta">Effective date: 11 December 2026</p>
+<p class="meta">Effective date: 23 December 2026</p>
 <p>This policy explains what data the KALYRA nutrition and calorie tracking app (“the app”) processes, why, and your rights. Questions and requests: <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a>.</p>
 
 <h2>1. Summary</h2>
@@ -158,7 +171,9 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 </ul>
 
 <h2>2. Stored on your device</h2>
-<p>Your profile (sex, age, height, weight, activity level, goal), meal, water, weight, activity and step records, custom foods, fasting and weekly menu plans, recent searches and settings are stored on your device. Steps are read from your phone’s own sensor and stay on the device. Notifications are scheduled on the device. On Android this data may be included in your device’s system backup (Google account backup).</p>
+<p>Your profile (sex, age, height, weight, activity level, goal), meal, water, weight, activity and step records, custom foods, fasting and weekly menu plans, recent searches and settings are stored on your device. Steps are read from your phone’s own sensor and stay on the device. Body measurements are also stored on your device. Progress photos are stored only on your device; they are not included in KALYRA’s cloud backup and are not sent to our server or to AI. Reminder notifications are scheduled on the device. On Android this data may be included in your device’s system backup (Google account backup).</p>
+<p><strong>Apple Health and Health Connect (optional):</strong> If you connect it, KALYRA reads only your steps and active calories from Apple Health on iPhone or Health Connect on Android; it never writes to them. This data is used only to show your daily activity in the app and in the home-screen widget, and is stored on your device. It is not used for advertising, not sold, and not sent to ad networks or to AI. You can disconnect in KALYRA at any time and withdraw the permission in the health app.</p>
+<p><strong>Location (route tracking, optional):</strong> When you start recording a walk or run, your precise location is used to draw your route and work out distance and pace. Location is read only while a recording is running and the app is open, never in the background. Routes are stored on your device; they are not included in KALYRA’s cloud backup and are not sent to our server, to AI or to ad networks. You can delete routes one by one or with “Delete all data”. You can turn off the location permission in your phone’s settings at any time. Data in these sections may be included in your phone’s own system backup (Google or iCloud).</p>
 
 <h2>3. Account and sign-in</h2>
 <p><strong>Anonymous account:</strong> for AI features and Premium status, the app creates an anonymous user ID on Supabase on first launch. It contains no name or email.</p>
@@ -173,36 +188,46 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <p><strong>Signing out:</strong> your account and cloud backup stay on the server; the data on the phone is cleared.</p>
 
 <h2>4. Cloud backup (optional)</h2>
-<p>If you have an account and tap “Back up now”, a copy of your app data (nutrition, weight, water and activity records, profile and settings) is sent to our server. Backups are never automatic. The backup is stored encrypted with a per-user key using AES-256-GCM and is not kept as plain text in the database. The encryption key is held on our server, so this is not end-to-end encryption. Your phone’s step sensor history is not included. A new backup replaces the previous one. Deleting your account deletes the backup.</p>
+<p>If you have an account and tap “Back up now” or turn on automatic backup, a copy of your app data (nutrition, weight, water and activity records, profile and settings) is sent to our server. Automatic backup is only turned on if you agree; while it is on, a backup is made when your entries change, at most every 6 hours, and you can turn it off at any time in Profile → Account & backup. The backup is stored encrypted with a per-user key using AES-256-GCM and is not kept as plain text in the database. The encryption key is held on our server, so this is not end-to-end encryption. Your phone’s step sensor history is not included. A new backup replaces the previous one. Deleting your account deletes the backup. If you sign in with Apple, we keep a refresh token from Apple encrypted on our server; it is used only to revoke the sign-in permission at Apple when you delete your account, and it is deleted with the account.</p>
 
 <h2>5. AI features (OpenAI)</h2>
 <p>The first time you use AI features, the app shows which data will be sent and asks for your consent.</p>
 <p><strong>Photo meal analysis:</strong> the meal photo you choose (downscaled) and the app language are sent through our server to OpenAI to estimate the foods and their approximate nutrition. Our server does not store the photo.</p>
-<p><strong>AI nutrition assistant:</strong> along with your messages (last 16) and short conversation notes we send: date and time; calorie, macro and meal targets; today’s meals (name, amount, values, time); a 7-day summary; water, steps and activity; current, goal and start weight, your last 20 weigh-ins, goal date and estimated energy needs; your diet preference, allergies and dislikes; any photo estimate you bring into the chat. Age, height, sex and name are not sent as fields (they are sent if you type them). Our server does not store the chat content.</p>
+<p><strong>AI nutrition assistant:</strong> along with your messages (last 16) and short conversation notes we send: date and time; calorie, macro and meal targets; today’s meals (name, amount, values, time); a 7-day summary; water, steps and activity; current, goal and start weight, your last 20 weigh-ins, goal date and estimated energy needs; your diet preference, allergies and dislikes; any photo estimate you bring into the chat; your diet plan, fasting hours and any fast in progress; if “Personal replies” is on, a short summary of your eating habits over the last 30 days (foods you often eat, your usual meal times) and the notes you confirmed for KALYRA AI to remember (likes, dislikes, food allergies, routines). The habit summary is computed on your device for each message; your older diary is not sent. Notes are added only when you confirm them, are stored on your device (and in your cloud backup if you make one), and can be viewed and deleted in Profile → “What KALYRA AI knows”, where you can also turn personal replies off. Age, height, sex and name are not sent as fields (they are sent if you type them). Our server does not store the chat content.</p>
 <p><strong>Text logging:</strong> when you log a meal by typing, the text is processed on the device. Voice input uses your keyboard’s own dictation; KALYRA does not use the microphone.</p>
 <p>OpenAI processes this data to generate replies and, under its own policy, keeps abuse-monitoring logs for up to 30 days by default (longer if required by law). Details: <a href="https://openai.com/policies/privacy-policy">OpenAI Privacy Policy</a>.</p>
 
 <p><strong>Reporting an AI reply:</strong> If you tap “Report” under an AI assistant reply, only that reply’s text and the app language are stored on our server together with your anonymous user ID; your own messages are not sent. Reports are reviewed only by the developer, for content moderation. They are deleted when you delete your account.</p>
-<h2>6. Food search and barcodes</h2>
+<h2>6. Friends and challenges (optional)</h2>
+<p>This feature is only for users who have created an account. If you set up a friend profile, the nickname and icon you choose are stored on our server and shown to your friends. Friendships are made with an invite link, a 6-character code or a QR code; there is no user search. Invite codes are valid for 7 days.</p>
+<p>Sharing a daily summary is off by default. If you turn it on, the following summary for today and yesterday is sent to our server and only your friends can see it: calories eaten and your calorie goal (or, if you prefer, only the percentage of your goal), protein, water and water goal, step count, whether you logged anything that day and whether you completed your fast. Weight, height, age, goal weight, meal and food names, notes and AI chats are never shared. This summary is health-related data; it is shared only with your explicit consent and you can turn sharing off at any time.</p>
+<p>In a challenge only daily points are visible; points are calculated on the server from the shared summary.</p>
+<p>In friend groups (3–6 people), members see each other’s nickname, icon and race points; members do not have to be friends with each other. The group name, membership and daily points (0 or 1 per day) are stored on our server; points are kept for about 40 days at most. You only join a group if you accept the invitation, and you can leave at any time.</p>
+<p>You can hide your daily summary from a friend, remove, block or report them. A report stores the reason you chose and both user IDs and is reviewed only by the developer.</p>
+<p>Invitation notifications: if you turn on “Tell me about invitations”, your phone’s notification ID (push token) and app language are stored on our server. When you receive a challenge or group invitation, when your invitation is accepted or when a group race starts, a short notification with the sender’s nickname or the group’s name is delivered to your phone through Expo and the notification service of Apple or Google. It never contains calories, weight or meals. The notification ID is deleted when you turn this off or sign out.</p>
+
+<h2>7. Food search and barcodes</h2>
 <p>Your search text or scanned barcode goes to our server and from there to the Open Food Facts and USDA FoodData Central databases; your account ID is not forwarded. Product images are loaded by your device directly from Open Food Facts servers, which therefore receive connection data such as your IP address.</p>
 
-<h2>7. Subscriptions (Premium)</h2>
+<h2>8. Subscriptions (Premium)</h2>
 <p>Purchases are made through the Apple App Store or Google Play; we never see your payment details. Subscription status is managed with RevenueCat, which receives your anonymous user ID and processes purchase history, locale and currency. The app sends RevenueCat no name, email or advertising ID. Details: <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.</p>
 
-<h2>8. Ads (Google AdMob)</h2>
+<h2>9. Ads (Google AdMob)</h2>
 <p>The free version shows Google AdMob ads. AdMob may collect data such as the advertising ID (if your device allows it), IP address, device and usage information to serve and measure ads. Where required (e.g. EU/EEA and UK) your consent is requested before ads load; you can change your choice in Profile → “Ad privacy options”. Our app adds no nutrition or health data to ad requests. Premium users see no ads. Details: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a>.</p>
 
-<h2>9. What our server keeps and for how long</h2>
+<h2>10. What our server keeps and for how long</h2>
 <ul>
 <li>Anonymous user ID and any linked email / sign-in identities: until you delete your account.</li>
 <li>Premium status (expiry and source) and monthly AI usage counts: until you delete your account.</li>
 <li>Request timestamps used against abuse: entries older than one hour are removed the next time you use that feature, otherwise kept until account deletion.</li>
 <li>Encrypted cloud backup (if any): until you delete the backup or your account.</li>
+<li>Friend profile, friendships, blocks and challenges: until you delete them or your account. Daily summaries: at most 9 days (days of a running challenge until it ends); deleted when you turn sharing off. Invite codes: valid for 7 days.</li>
+<li>Notification ID (if invitation notifications are on): until you turn them off, sign out or delete your account. Record of invitation notifications sent (without their content): about 40 days at most.</li>
 <li>The hosting provider’s technical logs (e.g. IP address): a short period depending on the provider’s plan.</li>
 </ul>
 <p>Our server and database are hosted in Supabase’s EU region (Frankfurt, Germany).</p>
 
-<h2>10. Service providers and international transfers</h2>
+<h2>11. Service providers and international transfers</h2>
 <table>
 <tr><th>Provider</th><th>Purpose</th></tr>
 <tr><td>Supabase</td><td>Server, database, sign-in, email codes (EU, Frankfurt)</td></tr>
@@ -210,34 +235,35 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <tr><td>RevenueCat</td><td>Subscription management</td></tr>
 <tr><td>Apple, Google</td><td>App store, payments, optional sign-in</td></tr>
 <tr><td>Google AdMob</td><td>Ads in the free version</td></tr>
+<tr><td>Expo</td><td>Delivery of invitation notifications</td></tr>
 <tr><td>Open Food Facts, USDA</td><td>Food and barcode databases</td></tr>
 </table>
-<p>Servers of OpenAI, RevenueCat, Google and Apple may be located outside Türkiye and the EU, including the United States. Only the data needed for the features described above is sent to them.</p>
+<p>Servers of OpenAI, RevenueCat, Expo, Google and Apple may be located outside Türkiye and the EU, including the United States. Only the data needed for the features described above is sent to them.</p>
 
-<h2>11. We do not sell your data</h2>
+<h2>12. We do not sell your data</h2>
 <p>We do not sell or rent your personal data. We do not use nutrition, weight or health data for advertising or profiling.</p>
 
-<h2>12. Deletion</h2>
+<h2>13. Deletion</h2>
 <p>Profile → “Delete my account and data” deletes your server account and all records linked to it (Premium record, usage counts, request logs, cloud backup, linked email and sign-in identities) together with the data on your device. Records held by OpenAI, RevenueCat, the app stores and the ad provider are not removed by this action; their own retention periods apply. Deleting the account does not cancel a store subscription; cancel it separately in the store settings. If you cannot access the app: <a href="delete-account.html">account deletion page</a>.</p>
 
-<h2>13. Your rights</h2>
+<h2>14. Your rights</h2>
 <p>Depending on where you live (e.g. KVKK in Türkiye, GDPR in the EU), you have the right to access your data, ask for it to be corrected or deleted, object to processing and withdraw consent. Because most of your data is only on your device, you can view, edit and delete it directly in the app. To withdraw AI consent, stop using AI features; you can change your ad choice in Profile. For other requests write to <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a>; we reply within the legal deadlines (30 days under KVKK, one month under GDPR). You may also complain to the data protection authority in your country.</p>
 
-<h2>14. Security</h2>
+<h2>15. Security</h2>
 <p>Traffic between the app and our server is encrypted with HTTPS. Secret keys are kept only on the server. Server tables are protected with row-level access rules. No system is completely secure; if a breach occurs we will notify as required by law.</p>
 
-<h2>15. Age</h2>
+<h2>16. Age</h2>
 <p>KALYRA is for users aged 18 and over. We do not knowingly collect data from children.</p>
 
-<h2>16. Changes</h2>
+<h2>17. Changes</h2>
 <p>We may update this policy. We will announce important changes in the app or on this page; the effective date is shown at the top.</p>
 
-<h2>17. Contact</h2>
+<h2>18. Contact</h2>
 <p><a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a></p>
 </article>
 <article data-lang="de" lang="de">
 <h1>KALYRA Datenschutzerklärung</h1>
-<p class="meta">Gültig ab: 11. Dezember 2026</p>
+<p class="meta">Gültig ab: 23. Dezember 2026</p>
 <p>Diese Erklärung beschreibt, welche Daten die Ernährungs- und Kalorien-App KALYRA („die App“) verarbeitet, warum, und welche Rechte du hast. Fragen und Anfragen: <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a>.</p>
 <h2>1. Kurz gesagt</h2>
 <ul>
@@ -248,7 +274,9 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <li>Du kannst dein Konto und deine Daten jederzeit in der App löschen.</li>
 </ul>
 <h2>2. Auf deinem Gerät gespeichert</h2>
-<p>Dein Profil (Geschlecht, Alter, Größe, Gewicht, Aktivitätsniveau, Ziel), Mahlzeiten-, Wasser-, Gewichts-, Aktivitäts- und Schritteinträge, eigene Lebensmittel, Fasten- und Wochenmenüpläne, letzte Suchen und Einstellungen werden auf deinem Gerät gespeichert. Schritte werden vom Sensor deines Telefons gelesen und bleiben auf dem Gerät. Benachrichtigungen werden auf dem Gerät geplant. Unter Android können diese Daten in die System-Sicherung (Google-Konto-Backup) einfließen.</p>
+<p>Dein Profil (Geschlecht, Alter, Größe, Gewicht, Aktivitätsniveau, Ziel), Mahlzeiten-, Wasser-, Gewichts-, Aktivitäts- und Schritteinträge, eigene Lebensmittel, Fasten- und Wochenmenüpläne, letzte Suchen und Einstellungen werden auf deinem Gerät gespeichert. Schritte werden vom Sensor deines Telefons gelesen und bleiben auf dem Gerät. Auch deine Körpermaße werden auf deinem Gerät gespeichert. Fortschrittsfotos werden nur auf deinem Gerät gespeichert; sie sind nicht im Cloud-Backup von KALYRA enthalten und werden nicht an unseren Server oder eine KI gesendet. Erinnerungen werden auf dem Gerät geplant. Unter Android können diese Daten in die System-Sicherung (Google-Konto-Backup) einfließen.</p>
+<p><strong>Apple Health und Health Connect (optional):</strong> Wenn du die Verbindung aktivierst, liest KALYRA nur deine Schritte und aktiven Kalorien aus Apple Health (iPhone) oder Health Connect (Android) und schreibt nichts hinein. Diese Daten dienen nur dazu, deine tägliche Aktivität in der App und im Startbildschirm-Widget anzuzeigen, und werden auf deinem Gerät gespeichert. Sie werden nicht für Werbung verwendet, nicht verkauft und nicht an Werbenetzwerke oder eine KI gesendet. Du kannst die Verbindung jederzeit in KALYRA trennen und die Berechtigung in der Gesundheits-App widerrufen.</p>
+<p><strong>Standort (Routenaufzeichnung, optional):</strong> Wenn du die Aufzeichnung eines Spaziergangs oder Laufs startest, wird dein genauer Standort verwendet, um deine Route zu zeichnen und Distanz und Tempo zu berechnen. Der Standort wird nur während einer laufenden Aufzeichnung bei geöffneter App gelesen, nie im Hintergrund. Routen werden auf deinem Gerät gespeichert; sie sind nicht im Cloud-Backup von KALYRA enthalten und werden nicht an unseren Server, eine KI oder Werbenetzwerke gesendet. Du kannst Routen einzeln oder mit „Alle Daten löschen“ löschen. Die Standortberechtigung kannst du jederzeit in den Telefoneinstellungen ausschalten. Daten aus diesen Abschnitten können in der System-Sicherung deines Telefons (Google oder iCloud) enthalten sein.</p>
 <h2>3. Konto und Anmeldung</h2>
 <p><strong>Anonymes Konto:</strong> Für KI-Funktionen und den Premium-Status erstellt die App beim ersten Start eine anonyme Benutzer-ID bei Supabase. Sie enthält weder Namen noch E-Mail.</p>
 <p><strong>Freiwilliges Konto:</strong> Wenn du ein Konto erstellst oder dich anmeldest, wird Folgendes mit deiner anonymen ID verknüpft:</p>
@@ -261,30 +289,39 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <p><strong>Google-Nutzerdaten:</strong> Die Nutzung und Weitergabe von Informationen, die KALYRA über Google-APIs erhält, an andere Apps erfolgt gemäß der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a> einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use). Wir verkaufen von Google erhaltene Daten nicht, nutzen sie nicht für Werbung und nicht zum Trainieren von KI-Modellen.</p>
 <p><strong>Abmelden:</strong> Konto und Cloud-Sicherung bleiben auf dem Server; die Daten auf dem Telefon werden gelöscht.</p>
 <h2>4. Cloud-Sicherung (freiwillig)</h2>
-<p>Wenn du ein Konto hast und auf „Jetzt sichern“ tippst, wird eine Kopie deiner App-Daten (Ernährungs-, Gewichts-, Wasser- und Aktivitätseinträge, Profil und Einstellungen) an unseren Server gesendet. Es gibt keine automatische Sicherung. Die Sicherung wird mit einem benutzerspezifischen Schlüssel per AES-256-GCM verschlüsselt gespeichert und liegt nicht im Klartext in der Datenbank. Der Schlüssel liegt auf unserem Server; es handelt sich daher nicht um eine Ende-zu-Ende-Verschlüsselung. Der Verlauf des Schrittsensors ist nicht enthalten. Eine neue Sicherung ersetzt die vorherige. Beim Löschen des Kontos wird auch die Sicherung gelöscht.</p>
+<p>Wenn du ein Konto hast und auf „Jetzt sichern“ tippst oder die automatische Sicherung einschaltest, wird eine Kopie deiner App-Daten (Ernährungs-, Gewichts-, Wasser- und Aktivitätseinträge, Profil und Einstellungen) an unseren Server gesendet. Die automatische Sicherung wird nur mit deiner Zustimmung eingeschaltet; dann wird bei Änderungen höchstens alle 6 Stunden gesichert, und du kannst sie jederzeit unter Profil → Konto & Sicherung ausschalten. Die Sicherung wird mit einem benutzerspezifischen Schlüssel per AES-256-GCM verschlüsselt gespeichert und liegt nicht im Klartext in der Datenbank. Der Schlüssel liegt auf unserem Server; es handelt sich daher nicht um eine Ende-zu-Ende-Verschlüsselung. Der Verlauf des Schrittsensors ist nicht enthalten. Eine neue Sicherung ersetzt die vorherige. Beim Löschen des Kontos wird auch die Sicherung gelöscht. Wenn du dich mit Apple anmeldest, speichern wir ein Aktualisierungstoken von Apple verschlüsselt auf unserem Server; es dient nur dazu, die Anmeldeberechtigung bei Apple zu widerrufen, wenn du dein Konto löschst, und wird mit dem Konto gelöscht.</p>
 <h2>5. KI-Funktionen (OpenAI)</h2>
 <p>Bei der ersten Nutzung zeigt die App, welche Daten gesendet werden, und bittet um deine Einwilligung.</p>
 <p><strong>Mahlzeitenerkennung per Foto:</strong> Das gewählte Foto (verkleinert) und die App-Sprache werden über unseren Server an OpenAI gesendet, um Lebensmittel und ungefähre Nährwerte zu schätzen. Unser Server speichert das Foto nicht.</p>
-<p><strong>KI-Ernährungsassistent:</strong> Zusammen mit deinen Nachrichten (die letzten 16) und kurzen Gesprächsnotizen senden wir: Datum und Uhrzeit; Kalorien-, Makro- und Mahlzeitenziele; heutige Mahlzeiten (Name, Menge, Werte, Uhrzeit); eine 7-Tage-Übersicht; Wasser, Schritte und Aktivität; aktuelles, Ziel- und Startgewicht, deine letzten 20 Wägungen, Zieldatum und geschätzten Energiebedarf; Ernährungsweise, Allergien und Abneigungen; eine Foto-Schätzung, die du in den Chat übernimmst. Alter, Größe, Geschlecht und Name werden nicht als eigene Felder gesendet (nur wenn du sie schreibst). Unser Server speichert den Chatinhalt nicht.</p>
+<p><strong>KI-Ernährungsassistent:</strong> Zusammen mit deinen Nachrichten (die letzten 16) und kurzen Gesprächsnotizen senden wir: Datum und Uhrzeit; Kalorien-, Makro- und Mahlzeitenziele; heutige Mahlzeiten (Name, Menge, Werte, Uhrzeit); eine 7-Tage-Übersicht; Wasser, Schritte und Aktivität; aktuelles, Ziel- und Startgewicht, deine letzten 20 Wägungen, Zieldatum und geschätzten Energiebedarf; Ernährungsweise, Allergien und Abneigungen; eine Foto-Schätzung, die du in den Chat übernimmst; dein Ernährungsplan, deine Fastenzeiten und ein laufendes Fasten; wenn „Persönliche Antworten“ an ist, eine kurze Übersicht deiner Essgewohnheiten der letzten 30 Tage (was du oft isst, deine üblichen Essenszeiten) und die Notizen, die KALYRA AI sich mit deiner Bestätigung merkt (Vorlieben, Abneigungen, Lebensmittelallergien, Gewohnheiten). Die Übersicht wird für jede Nachricht auf deinem Gerät berechnet; dein älteres Tagebuch wird nicht gesendet. Notizen kommen nur mit deiner Bestätigung dazu, werden auf deinem Gerät (und in deinem Cloud-Backup, falls du eines erstellst) gespeichert und lassen sich unter Profil → „Was KALYRA AI weiß“ ansehen und löschen; dort kannst du persönliche Antworten auch ausschalten. Alter, Größe, Geschlecht und Name werden nicht als eigene Felder gesendet (nur wenn du sie schreibst). Unser Server speichert den Chatinhalt nicht.</p>
 <p><strong>Eintrag per Text:</strong> Getippter Text wird auf dem Gerät verarbeitet. Spracheingabe nutzt die Diktierfunktion deiner Tastatur; KALYRA verwendet das Mikrofon nicht.</p>
 <p>OpenAI verarbeitet diese Daten, um Antworten zu erzeugen, und speichert gemäß eigener Richtlinie Protokolle zur Missbrauchserkennung standardmäßig bis zu 30 Tage (länger, falls gesetzlich vorgeschrieben). Details: <a href="https://openai.com/policies/privacy-policy">Datenschutzrichtlinie von OpenAI</a>.</p>
 <p><strong>KI-Antwort melden:</strong> Wenn du unter einer Antwort des KI-Assistenten auf „Melden“ tippst, werden nur der Text dieser Antwort und die App-Sprache zusammen mit deiner anonymen Nutzerkennung auf unserem Server gespeichert; deine eigenen Nachrichten werden nicht gesendet. Meldungen sieht nur der Entwickler, zur Inhaltsprüfung. Sie werden gelöscht, wenn du dein Konto löschst.</p>
-<h2>6. Lebensmittelsuche und Barcodes</h2>
+<h2>6. Freunde und Challenges (optional)</h2>
+<p>Diese Funktion gibt es nur für Nutzer mit Konto. Wenn du ein Freundesprofil anlegst, werden der gewählte Spitzname und das Symbol auf unserem Server gespeichert und deinen Freunden angezeigt. Freundschaften entstehen über einen Einladungslink, einen 6-stelligen Code oder einen QR-Code; eine Nutzersuche gibt es nicht. Einladungscodes sind 7 Tage gültig.</p>
+<p>Das Teilen einer Tageszusammenfassung ist standardmäßig aus. Schaltest du es ein, wird für heute und gestern folgende Zusammenfassung an unseren Server gesendet und nur deinen Freunden angezeigt: gegessene Kalorien und dein Kalorienziel (auf Wunsch nur der Anteil am Ziel), Protein, Wasser und Wasserziel, Schritte, ob du an dem Tag etwas eingetragen und ob du dein Fasten abgeschlossen hast. Gewicht, Größe, Alter, Zielgewicht, Mahlzeiten- und Lebensmittelnamen, Notizen und KI-Chats werden nie geteilt. Diese Zusammenfassung sind Gesundheitsdaten; sie werden nur mit deiner ausdrücklichen Einwilligung geteilt und du kannst das Teilen jederzeit ausschalten.</p>
+<p>In einer Challenge sind nur die Tagespunkte sichtbar; sie werden auf dem Server aus der geteilten Zusammenfassung berechnet.</p>
+<p>In Freundesgruppen (3–6 Personen) sehen die Mitglieder gegenseitig Spitznamen, Symbol und Rennpunkte; die Mitglieder müssen nicht miteinander befreundet sein. Gruppenname, Mitgliedschaft und Tagespunkte (0 oder 1 pro Tag) werden auf unserem Server gespeichert, Punkte höchstens etwa 40 Tage. Du trittst einer Gruppe nur bei, wenn du die Einladung annimmst, und kannst sie jederzeit verlassen.</p>
+<p>Du kannst deine Tageszusammenfassung vor einem Freund verbergen, ihn entfernen, blockieren oder melden. Eine Meldung speichert den gewählten Grund und beide Nutzer-IDs und wird nur vom Entwickler geprüft.</p>
+<p>Mitteilungen zu Einladungen: Wenn du „Bei Einladungen benachrichtigen“ einschaltest, werden die Mitteilungs-ID deines Telefons (Push-Token) und die App-Sprache auf unserem Server gespeichert. Bei einer Einladung zu einer Challenge oder Gruppe, wenn deine Einladung angenommen wird oder wenn ein Gruppenrennen startet, wird eine kurze Mitteilung mit dem Spitznamen des Absenders oder dem Gruppennamen über Expo und den Mitteilungsdienst von Apple oder Google an dein Telefon gesendet. Sie enthält nie Kalorien, Gewicht oder Mahlzeiten. Die Mitteilungs-ID wird gelöscht, wenn du die Funktion ausschaltest oder dich abmeldest.</p>
+<h2>7. Lebensmittelsuche und Barcodes</h2>
 <p>Suchtext oder gescannter Barcode gehen an unseren Server und von dort an die Datenbanken Open Food Facts und USDA FoodData Central; deine Konto-ID wird nicht weitergegeben. Produktbilder lädt dein Gerät direkt von Servern von Open Food Facts, die dabei Verbindungsdaten wie deine IP-Adresse erhalten.</p>
-<h2>7. Abonnement (Premium)</h2>
+<h2>8. Abonnement (Premium)</h2>
 <p>Käufe erfolgen über den Apple App Store oder Google Play; Zahlungsdaten sehen wir nicht. Der Abo-Status wird mit RevenueCat verwaltet, das deine anonyme Benutzer-ID erhält und Kaufhistorie, Gebietsschema und Währung verarbeitet. Die App sendet RevenueCat keinen Namen, keine E-Mail und keine Werbe-ID. Details: <a href="https://www.revenuecat.com/privacy">Datenschutzrichtlinie von RevenueCat</a>.</p>
-<h2>8. Werbung (Google AdMob)</h2>
+<h2>9. Werbung (Google AdMob)</h2>
 <p>In der kostenlosen Version wird Werbung von Google AdMob angezeigt. AdMob kann Daten wie die Werbe-ID (sofern dein Gerät es erlaubt), IP-Adresse, Geräte- und Nutzungsdaten erheben, um Werbung auszuliefern und zu messen. Wo erforderlich (z. B. EU/EWR und Vereinigtes Königreich) wird vor dem Laden von Werbung deine Einwilligung eingeholt; du kannst sie unter Profil → „Datenschutzoptionen für Werbung“ ändern. Unsere App fügt Werbeanfragen keine Ernährungs- oder Gesundheitsdaten hinzu. Premium-Nutzer sehen keine Werbung. Details: <a href="https://policies.google.com/technologies/partner-sites">Wie Google Daten von Apps verwendet, die Google-Dienste nutzen</a>.</p>
-<h2>9. Was unser Server speichert und wie lange</h2>
+<h2>10. Was unser Server speichert und wie lange</h2>
 <ul>
 <li>Anonyme Benutzer-ID und ggf. verknüpfte E-Mail / Anmeldeidentitäten: bis zur Löschung des Kontos.</li>
 <li>Premium-Status (Ablauf und Quelle) und monatliche KI-Nutzungszahlen: bis zur Löschung des Kontos.</li>
 <li>Zeitstempel von Anfragen zum Schutz vor Missbrauch: Einträge älter als eine Stunde werden bei der nächsten Nutzung derselben Funktion entfernt, sonst bis zur Kontolöschung behalten.</li>
 <li>Verschlüsselte Cloud-Sicherung (falls vorhanden): bis du sie oder dein Konto löschst.</li>
+<li>Freundesprofil, Freundschaften, Blockierungen und Challenges: bis du sie oder dein Konto löschst. Tageszusammenfassungen: höchstens 9 Tage (Tage einer laufenden Challenge bis zu deren Ende); werden gelöscht, wenn du das Teilen ausschaltest. Einladungscodes: 7 Tage gültig.</li>
+<li>Mitteilungs-ID (falls Mitteilungen zu Einladungen eingeschaltet sind): bis du sie ausschaltest, dich abmeldest oder dein Konto löschst. Protokoll gesendeter Mitteilungen zu Einladungen (ohne Inhalt): höchstens etwa 40 Tage.</li>
 <li>Technische Protokolle des Hosting-Anbieters (z. B. IP-Adresse): kurzer Zeitraum je nach Tarif des Anbieters.</li>
 </ul>
 <p>Server und Datenbank werden in der EU-Region von Supabase (Frankfurt, Deutschland) betrieben.</p>
-<h2>10. Dienstleister und Übermittlung ins Ausland</h2>
+<h2>11. Dienstleister und Übermittlung ins Ausland</h2>
 <table>
 <tr><th>Anbieter</th><th>Zweck</th></tr>
 <tr><td>Supabase</td><td>Server, Datenbank, Anmeldung, E-Mail-Codes (EU, Frankfurt)</td></tr>
@@ -292,27 +329,28 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <tr><td>RevenueCat</td><td>Abo-Verwaltung</td></tr>
 <tr><td>Apple, Google</td><td>App-Store, Zahlung, optionale Anmeldung</td></tr>
 <tr><td>Google AdMob</td><td>Werbung in der kostenlosen Version</td></tr>
+<tr><td>Expo</td><td>Zustellung der Mitteilungen zu Einladungen</td></tr>
 <tr><td>Open Food Facts, USDA</td><td>Lebensmittel- und Barcode-Datenbanken</td></tr>
 </table>
-<p>Server von OpenAI, RevenueCat, Google und Apple können sich außerhalb der Türkei und der EU befinden, auch in den USA. Es werden nur die für die beschriebenen Funktionen nötigen Daten gesendet.</p>
-<h2>11. Wir verkaufen deine Daten nicht</h2>
+<p>Server von OpenAI, RevenueCat, Expo, Google und Apple können sich außerhalb der Türkei und der EU befinden, auch in den USA. Es werden nur die für die beschriebenen Funktionen nötigen Daten gesendet.</p>
+<h2>12. Wir verkaufen deine Daten nicht</h2>
 <p>Wir verkaufen oder vermieten keine personenbezogenen Daten. Ernährungs-, Gewichts- und Gesundheitsdaten nutzen wir nicht für Werbung oder Profilbildung.</p>
-<h2>12. Löschung</h2>
+<h2>13. Löschung</h2>
 <p>Profil → „Konto und Daten löschen“ löscht dein Serverkonto mit allen verknüpften Einträgen (Premium-Eintrag, Nutzungszahlen, Anfrageprotokolle, Cloud-Sicherung, verknüpfte E-Mail und Anmeldeidentitäten) sowie die Daten auf deinem Gerät. Einträge bei OpenAI, RevenueCat, den App-Stores und dem Werbeanbieter werden dadurch nicht entfernt; dort gelten deren Aufbewahrungsfristen. Das Löschen des Kontos kündigt kein Store-Abo; kündige es separat in den Store-Einstellungen. Ohne Zugriff auf die App: <a href="delete-account.html">Seite zur Kontolöschung</a>.</p>
-<h2>13. Deine Rechte</h2>
+<h2>14. Deine Rechte</h2>
 <p>Je nach Wohnort (z. B. DSGVO in der EU, KVKK in der Türkei) hast du das Recht auf Auskunft, Berichtigung, Löschung, Widerspruch und Widerruf deiner Einwilligung. Da die meisten Daten nur auf deinem Gerät liegen, kannst du sie direkt in der App ansehen, bearbeiten und löschen. Die KI-Einwilligung widerrufst du, indem du KI-Funktionen nicht mehr nutzt; die Werbeeinwilligung änderst du im Profil. Für andere Anfragen schreib an <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a>; wir antworten innerhalb der gesetzlichen Fristen (DSGVO: ein Monat, KVKK: 30 Tage). Du kannst dich außerdem bei der Datenschutzbehörde deines Landes beschweren.</p>
-<h2>14. Sicherheit</h2>
+<h2>15. Sicherheit</h2>
 <p>Die Verbindung zwischen App und Server ist per HTTPS verschlüsselt. Geheime Schlüssel liegen nur auf dem Server. Servertabellen sind durch Zugriffsregeln auf Zeilenebene geschützt. Kein System ist vollkommen sicher; bei einer Datenpanne informieren wir wie gesetzlich vorgeschrieben.</p>
-<h2>15. Alter</h2>
+<h2>16. Alter</h2>
 <p>KALYRA richtet sich an Nutzer ab 18 Jahren. Wir erheben wissentlich keine Daten von Kindern.</p>
-<h2>16. Änderungen</h2>
+<h2>17. Änderungen</h2>
 <p>Wir können diese Erklärung aktualisieren. Wichtige Änderungen kündigen wir in der App oder auf dieser Seite an; das Gültigkeitsdatum steht oben.</p>
-<h2>17. Kontakt</h2>
+<h2>18. Kontakt</h2>
 <p><a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a></p>
 </article>
 <article data-lang="es" lang="es">
 <h1>Política de privacidad de KALYRA</h1>
-<p class="meta">Fecha de entrada en vigor: 11 de diciembre de 2026</p>
+<p class="meta">Fecha de entrada en vigor: 23 de diciembre de 2026</p>
 <p>Esta política explica qué datos trata la app de nutrición y calorías KALYRA («la app»), por qué y cuáles son tus derechos. Preguntas y solicitudes: <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a>.</p>
 <h2>1. En resumen</h2>
 <ul>
@@ -323,7 +361,9 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <li>Puedes eliminar tu cuenta y tus datos desde la app en cualquier momento.</li>
 </ul>
 <h2>2. Guardado en tu dispositivo</h2>
-<p>Tu perfil (sexo, edad, altura, peso, nivel de actividad, objetivo), tus registros de comidas, agua, peso, actividad y pasos, alimentos propios, planes de ayuno y menú semanal, búsquedas recientes y ajustes se guardan en tu dispositivo. Los pasos se leen del sensor de tu teléfono y permanecen en el dispositivo. Las notificaciones se programan en el dispositivo. En Android, estos datos pueden incluirse en la copia de seguridad del sistema (copia de la cuenta de Google).</p>
+<p>Tu perfil (sexo, edad, altura, peso, nivel de actividad, objetivo), tus registros de comidas, agua, peso, actividad y pasos, alimentos propios, planes de ayuno y menú semanal, búsquedas recientes y ajustes se guardan en tu dispositivo. Los pasos se leen del sensor de tu teléfono y permanecen en el dispositivo. Tus medidas corporales también se guardan en tu dispositivo. Las fotos de progreso se guardan solo en tu dispositivo; no se incluyen en la copia en la nube de KALYRA ni se envían a nuestro servidor o a la IA. Los recordatorios se programan en el dispositivo. En Android, estos datos pueden incluirse en la copia de seguridad del sistema (copia de la cuenta de Google).</p>
+<p><strong>Apple Health y Health Connect (opcional):</strong> Si lo conectas, KALYRA lee solo tus pasos y calorías activas de Apple Health en iPhone o de Health Connect en Android; nunca escribe en ellos. Estos datos se usan solo para mostrar tu actividad diaria en la app y en el widget de la pantalla de inicio, y se guardan en tu dispositivo. No se usan para publicidad, no se venden y no se envían a redes publicitarias ni a la IA. Puedes desconectarlo en KALYRA cuando quieras y retirar el permiso en la app de salud.</p>
+<p><strong>Ubicación (seguimiento de rutas, opcional):</strong> Cuando empiezas a grabar una caminata o carrera, se usa tu ubicación precisa para dibujar tu ruta y calcular la distancia y el ritmo. La ubicación se lee solo mientras hay una grabación en curso y la app está abierta, nunca en segundo plano. Las rutas se guardan en tu dispositivo; no se incluyen en la copia en la nube de KALYRA ni se envían a nuestro servidor, a la IA o a redes publicitarias. Puedes borrar las rutas una a una o con “Borrar todos los datos”. Puedes desactivar el permiso de ubicación en los ajustes del teléfono cuando quieras. Los datos de estas secciones pueden incluirse en la copia de seguridad del sistema de tu teléfono (Google o iCloud).</p>
 <h2>3. Cuenta e inicio de sesión</h2>
 <p><strong>Cuenta anónima:</strong> para las funciones de IA y el estado Premium, la app crea un ID de usuario anónimo en Supabase al primer inicio. No contiene nombre ni correo.</p>
 <p><strong>Cuenta opcional:</strong> si creas una cuenta o inicias sesión, se vincula a tu ID anónimo lo siguiente:</p>
@@ -336,30 +376,39 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <p><strong>Datos de usuario de Google:</strong> el uso que hace KALYRA de la información recibida de las API de Google, y su transferencia a cualquier otra app, se ajustará a la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de datos de usuario de los servicios de API de Google</a>, incluidos los requisitos de Uso limitado. No vendemos los datos recibidos de Google, no los usamos para publicidad ni para entrenar modelos de IA.</p>
 <p><strong>Cerrar sesión:</strong> tu cuenta y tu copia en la nube permanecen en el servidor; los datos del teléfono se borran.</p>
 <h2>4. Copia de seguridad en la nube (opcional)</h2>
-<p>Si tienes una cuenta y pulsas «Hacer copia ahora», se envía a nuestro servidor una copia de los datos de la app (registros de nutrición, peso, agua y actividad, perfil y ajustes). Nunca se hacen copias automáticas. La copia se guarda cifrada con una clave por usuario mediante AES-256-GCM y no se almacena en texto plano en la base de datos. La clave de cifrado está en nuestro servidor, por lo que no es un cifrado de extremo a extremo. El historial del sensor de pasos no se incluye. Una copia nueva sustituye a la anterior. Al eliminar tu cuenta se elimina también la copia.</p>
+<p>Si tienes una cuenta y pulsas «Hacer copia ahora» o activas la copia automática, se envía a nuestro servidor una copia de los datos de la app (registros de nutrición, peso, agua y actividad, perfil y ajustes). La copia automática solo se activa si la aceptas; mientras está activa, se hace una copia cuando cambian tus registros, como máximo cada 6 horas, y puedes desactivarla cuando quieras en Perfil → Cuenta y copia. La copia se guarda cifrada con una clave por usuario mediante AES-256-GCM y no se almacena en texto plano en la base de datos. La clave de cifrado está en nuestro servidor, por lo que no es un cifrado de extremo a extremo. El historial del sensor de pasos no se incluye. Una copia nueva sustituye a la anterior. Al eliminar tu cuenta se elimina también la copia. Si inicias sesión con Apple, guardamos cifrado en nuestro servidor un token de actualización de Apple; solo se usa para revocar el permiso de inicio de sesión en Apple cuando eliminas tu cuenta, y se elimina con ella.</p>
 <h2>5. Funciones de IA (OpenAI)</h2>
 <p>La primera vez que usas funciones de IA, la app muestra qué datos se enviarán y pide tu consentimiento.</p>
 <p><strong>Análisis de comidas por foto:</strong> la foto que eliges (reducida) y el idioma de la app se envían a través de nuestro servidor a OpenAI para estimar los alimentos y sus valores nutricionales aproximados. Nuestro servidor no guarda la foto.</p>
-<p><strong>Asistente de nutrición con IA:</strong> junto con tus mensajes (los últimos 16) y breves notas de la conversación enviamos: fecha y hora; objetivos de calorías, macros y comidas; las comidas de hoy (nombre, cantidad, valores, hora); un resumen de 7 días; agua, pasos y actividad; peso actual, objetivo e inicial, tus últimos 20 pesajes, fecha objetivo y necesidad energética estimada; tu preferencia de dieta, alergias y alimentos que no te gustan; la estimación de una foto que lleves al chat. Edad, altura, sexo y nombre no se envían como campos (sí si los escribes). Nuestro servidor no guarda el contenido del chat.</p>
+<p><strong>Asistente de nutrición con IA:</strong> junto con tus mensajes (los últimos 16) y breves notas de la conversación enviamos: fecha y hora; objetivos de calorías, macros y comidas; las comidas de hoy (nombre, cantidad, valores, hora); un resumen de 7 días; agua, pasos y actividad; peso actual, objetivo e inicial, tus últimos 20 pesajes, fecha objetivo y necesidad energética estimada; tu preferencia de dieta, alergias y alimentos que no te gustan; la estimación de una foto que lleves al chat; tu plan de dieta, tus horas de ayuno y un ayuno en curso; si “Respuestas personales” está activado, un breve resumen de tus hábitos de los últimos 30 días (alimentos que comes a menudo, tus horas de comida habituales) y las notas que confirmaste para que KALYRA AI recuerde (gustos, lo que no te gusta, alergias alimentarias, rutinas). El resumen se calcula en tu dispositivo con cada mensaje; tu diario antiguo no se envía. Las notas solo se añaden si las confirmas, se guardan en tu dispositivo (y en tu copia en la nube si la haces) y puedes verlas y borrarlas en Perfil → “Lo que sabe KALYRA AI”, donde también puedes desactivar las respuestas personales. Edad, altura, sexo y nombre no se envían como campos (sí si los escribes). Nuestro servidor no guarda el contenido del chat.</p>
 <p><strong>Registro por texto:</strong> al registrar una comida escribiendo, el texto se procesa en el dispositivo. La entrada por voz usa el dictado de tu teclado; KALYRA no usa el micrófono.</p>
 <p>OpenAI trata estos datos para generar respuestas y, según su propia política, conserva registros de control de abusos hasta 30 días por defecto (más si la ley lo exige). Detalles: <a href="https://openai.com/policies/privacy-policy">Política de privacidad de OpenAI</a>.</p>
 <p><strong>Reportar una respuesta de la IA:</strong> Si tocas «Reportar» bajo una respuesta del asistente de IA, solo se guardan en nuestro servidor el texto de esa respuesta y el idioma de la app, junto con tu ID de usuario anónimo; tus propios mensajes no se envían. Solo el desarrollador revisa los reportes, para moderar el contenido. Se eliminan cuando eliminas tu cuenta.</p>
-<h2>6. Búsqueda de alimentos y códigos de barras</h2>
+<h2>6. Amigos y retos (opcional)</h2>
+<p>Esta función es solo para usuarios con cuenta. Si creas un perfil de amigos, el apodo y el icono que elijas se guardan en nuestro servidor y los ven tus amigos. Las amistades se crean con un enlace de invitación, un código de 6 caracteres o un código QR; no hay búsqueda de usuarios. Los códigos de invitación son válidos 7 días.</p>
+<p>Compartir el resumen diario está desactivado por defecto. Si lo activas, se envía a nuestro servidor el siguiente resumen de hoy y de ayer, que solo ven tus amigos: calorías consumidas y tu objetivo de calorías (o, si lo prefieres, solo el porcentaje del objetivo), proteína, agua y objetivo de agua, pasos, si registraste algo ese día y si completaste tu ayuno. El peso, la altura, la edad, el peso objetivo, los nombres de comidas y alimentos, las notas y los chats con la IA nunca se comparten. Este resumen es un dato relacionado con la salud; solo se comparte con tu consentimiento expreso y puedes desactivarlo cuando quieras.</p>
+<p>En un reto solo se ven los puntos diarios; se calculan en el servidor a partir del resumen compartido.</p>
+<p>En los grupos de amigos (de 3 a 6 personas), los miembros ven el apodo, el icono y los puntos de los demás; no hace falta que sean amigos entre sí. El nombre del grupo, los miembros y los puntos diarios (0 o 1 por día) se guardan en nuestro servidor; los puntos, unos 40 días como máximo. Solo entras en un grupo si aceptas la invitación y puedes salir cuando quieras.</p>
+<p>Puedes ocultar tu resumen diario a un amigo, eliminarlo, bloquearlo o denunciarlo. Una denuncia guarda el motivo elegido y los dos ID de usuario, y solo la revisa el desarrollador.</p>
+<p>Notificaciones de invitaciones: si activas «Avisarme de las invitaciones», el identificador de notificaciones de tu teléfono (token push) y el idioma de la app se guardan en nuestro servidor. Cuando recibes una invitación a un reto o a un grupo, cuando aceptan tu invitación o cuando empieza una carrera de grupo, se envía a tu teléfono una notificación breve con el apodo de quien la envía o el nombre del grupo a través de Expo y del servicio de notificaciones de Apple o Google. Nunca incluye calorías, peso ni comidas. El identificador se borra cuando lo desactivas o cierras sesión.</p>
+<h2>7. Búsqueda de alimentos y códigos de barras</h2>
 <p>El texto que buscas o el código de barras escaneado va a nuestro servidor y de ahí a las bases de datos de Open Food Facts y USDA FoodData Central; tu ID de cuenta no se reenvía. Las imágenes de productos las carga tu dispositivo directamente desde los servidores de Open Food Facts, que reciben datos de conexión como tu dirección IP.</p>
-<h2>7. Suscripción (Premium)</h2>
+<h2>8. Suscripción (Premium)</h2>
 <p>Las compras se hacen a través de Apple App Store o Google Play; nunca vemos tus datos de pago. El estado de la suscripción se gestiona con RevenueCat, que recibe tu ID de usuario anónimo y trata el historial de compras, la configuración regional y la moneda. La app no envía a RevenueCat nombre, correo ni ID de publicidad. Detalles: <a href="https://www.revenuecat.com/privacy">Política de privacidad de RevenueCat</a>.</p>
-<h2>8. Publicidad (Google AdMob)</h2>
+<h2>9. Publicidad (Google AdMob)</h2>
 <p>La versión gratuita muestra anuncios de Google AdMob. AdMob puede recopilar datos como el ID de publicidad (si tu dispositivo lo permite), la dirección IP y datos del dispositivo y de uso para mostrar y medir anuncios. Donde es obligatorio (p. ej., UE/EEE y Reino Unido) se pide tu consentimiento antes de cargar anuncios; puedes cambiarlo en Perfil → «Opciones de privacidad de anuncios». Nuestra app no añade datos de nutrición ni de salud a las solicitudes de anuncios. Los usuarios Premium no ven anuncios. Detalles: <a href="https://policies.google.com/technologies/partner-sites">Cómo usa Google la información de las apps que utilizan sus servicios</a>.</p>
-<h2>9. Qué guarda nuestro servidor y durante cuánto tiempo</h2>
+<h2>10. Qué guarda nuestro servidor y durante cuánto tiempo</h2>
 <ul>
 <li>ID de usuario anónimo y, en su caso, correo e identidades de inicio de sesión vinculadas: hasta que elimines tu cuenta.</li>
 <li>Estado Premium (vencimiento y origen) y recuentos mensuales de uso de IA: hasta que elimines tu cuenta.</li>
 <li>Marcas de tiempo de solicitudes para prevenir abusos: las de más de una hora se eliminan la próxima vez que usas esa función; si no, se conservan hasta eliminar la cuenta.</li>
 <li>Copia cifrada en la nube (si existe): hasta que elimines la copia o tu cuenta.</li>
+<li>Perfil de amigos, amistades, bloqueos y retos: hasta que los borres o borres tu cuenta. Resúmenes diarios: 9 días como máximo (los días de un reto en curso, hasta que termine); se borran al desactivar el compartir. Códigos de invitación: válidos 7 días.</li>
+<li>Identificador de notificaciones (si las notificaciones de invitaciones están activadas): hasta que las desactives, cierres sesión o elimines tu cuenta. Registro de notificaciones de invitaciones enviadas (sin su contenido): unos 40 días como máximo.</li>
 <li>Registros técnicos del proveedor de alojamiento (p. ej., dirección IP): un periodo corto según el plan del proveedor.</li>
 </ul>
 <p>Nuestro servidor y base de datos están alojados en la región de la UE de Supabase (Fráncfort, Alemania).</p>
-<h2>10. Proveedores de servicios y transferencias internacionales</h2>
+<h2>11. Proveedores de servicios y transferencias internacionales</h2>
 <table>
 <tr><th>Proveedor</th><th>Finalidad</th></tr>
 <tr><td>Supabase</td><td>Servidor, base de datos, inicio de sesión, códigos por correo (UE, Fráncfort)</td></tr>
@@ -367,27 +416,28 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <tr><td>RevenueCat</td><td>Gestión de suscripciones</td></tr>
 <tr><td>Apple, Google</td><td>Tienda de apps, pagos, inicio de sesión opcional</td></tr>
 <tr><td>Google AdMob</td><td>Anuncios en la versión gratuita</td></tr>
+<tr><td>Expo</td><td>Entrega de las notificaciones de invitaciones</td></tr>
 <tr><td>Open Food Facts, USDA</td><td>Bases de datos de alimentos y códigos de barras</td></tr>
 </table>
-<p>Los servidores de OpenAI, RevenueCat, Google y Apple pueden estar fuera de Turquía y de la UE, incluidos los Estados Unidos. Solo se les envían los datos necesarios para las funciones descritas.</p>
-<h2>11. No vendemos tus datos</h2>
+<p>Los servidores de OpenAI, RevenueCat, Expo, Google y Apple pueden estar fuera de Turquía y de la UE, incluidos los Estados Unidos. Solo se les envían los datos necesarios para las funciones descritas.</p>
+<h2>12. No vendemos tus datos</h2>
 <p>No vendemos ni alquilamos tus datos personales. No usamos datos de nutrición, peso o salud para publicidad ni elaboración de perfiles.</p>
-<h2>12. Eliminación</h2>
+<h2>13. Eliminación</h2>
 <p>Perfil → «Eliminar mi cuenta y mis datos» elimina tu cuenta del servidor y todos los registros vinculados (registro Premium, recuentos de uso, registros de solicitudes, copia en la nube, correo e identidades de inicio de sesión vinculadas) junto con los datos de tu dispositivo. Los registros de OpenAI, RevenueCat, las tiendas de apps y el proveedor de anuncios no se eliminan con esta acción; se rigen por sus propios plazos. Eliminar la cuenta no cancela la suscripción de la tienda; cancélala por separado en los ajustes de la tienda. Si no puedes acceder a la app: <a href="delete-account.html">página de eliminación de cuenta</a>.</p>
-<h2>13. Tus derechos</h2>
+<h2>14. Tus derechos</h2>
 <p>Según dónde vivas (p. ej., RGPD en la UE, KVKK en Turquía), tienes derecho a acceder a tus datos, pedir su rectificación o supresión, oponerte al tratamiento y retirar tu consentimiento. Como la mayoría de tus datos están solo en tu dispositivo, puedes verlos, editarlos y borrarlos directamente en la app. Para retirar el consentimiento de IA, deja de usar las funciones de IA; puedes cambiar tu elección de anuncios en Perfil. Para otras solicitudes escribe a <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a>; respondemos dentro de los plazos legales (un mes según el RGPD, 30 días según la KVKK). También puedes reclamar ante la autoridad de protección de datos de tu país.</p>
-<h2>14. Seguridad</h2>
+<h2>15. Seguridad</h2>
 <p>El tráfico entre la app y nuestro servidor se cifra con HTTPS. Las claves secretas solo se guardan en el servidor. Las tablas del servidor están protegidas con reglas de acceso por fila. Ningún sistema es totalmente seguro; si se produce una brecha, lo notificaremos según exija la ley.</p>
-<h2>15. Edad</h2>
+<h2>16. Edad</h2>
 <p>KALYRA es para usuarios de 18 años o más. No recopilamos datos de menores a sabiendas.</p>
-<h2>16. Cambios</h2>
+<h2>17. Cambios</h2>
 <p>Podemos actualizar esta política. Anunciaremos los cambios importantes en la app o en esta página; la fecha de entrada en vigor figura arriba.</p>
-<h2>17. Contacto</h2>
+<h2>18. Contacto</h2>
 <p><a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a></p>
 </article>
 <article data-lang="fr" lang="fr">
 <h1>Politique de confidentialité de KALYRA</h1>
-<p class="meta">Date d’entrée en vigueur : 11 décembre 2026</p>
+<p class="meta">Date d’entrée en vigueur : 23 décembre 2026</p>
 <p>Cette politique explique quelles données l’app de nutrition et de calories KALYRA (« l’app ») traite, pourquoi, et quels sont tes droits. Questions et demandes : <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a>.</p>
 <h2>1. En bref</h2>
 <ul>
@@ -398,7 +448,9 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <li>Tu peux supprimer ton compte et tes données depuis l’app à tout moment.</li>
 </ul>
 <h2>2. Stocké sur ton appareil</h2>
-<p>Ton profil (sexe, âge, taille, poids, niveau d’activité, objectif), tes enregistrements de repas, d’eau, de poids, d’activité et de pas, tes aliments personnalisés, tes plans de jeûne et de menu hebdomadaire, tes recherches récentes et tes réglages sont stockés sur ton appareil. Les pas sont lus par le capteur de ton téléphone et restent sur l’appareil. Les notifications sont programmées sur l’appareil. Sur Android, ces données peuvent être incluses dans la sauvegarde système (sauvegarde du compte Google).</p>
+<p>Ton profil (sexe, âge, taille, poids, niveau d’activité, objectif), tes enregistrements de repas, d’eau, de poids, d’activité et de pas, tes aliments personnalisés, tes plans de jeûne et de menu hebdomadaire, tes recherches récentes et tes réglages sont stockés sur ton appareil. Les pas sont lus par le capteur de ton téléphone et restent sur l’appareil. Tes mensurations sont aussi stockées sur ton appareil. Les photos de progression sont stockées uniquement sur ton appareil ; elles ne sont pas incluses dans la sauvegarde cloud de KALYRA et ne sont envoyées ni à notre serveur ni à l’IA. Les rappels sont programmés sur l’appareil. Sur Android, ces données peuvent être incluses dans la sauvegarde système (sauvegarde du compte Google).</p>
+<p><strong>Apple Health et Health Connect (facultatif):</strong> Si tu actives la connexion, KALYRA lit uniquement tes pas et tes calories actives depuis Apple Health sur iPhone ou Health Connect sur Android ; elle n’y écrit jamais rien. Ces données servent uniquement à afficher ton activité du jour dans l’app et dans le widget de l’écran d’accueil, et sont stockées sur ton appareil. Elles ne sont pas utilisées pour la publicité, ne sont pas vendues et ne sont envoyées ni aux réseaux publicitaires ni à l’IA. Tu peux te déconnecter dans KALYRA à tout moment et retirer l’autorisation dans l’app de santé.</p>
+<p><strong>Localisation (suivi de parcours, facultatif):</strong> Quand tu lances l’enregistrement d’une marche ou d’une course, ta position précise est utilisée pour dessiner ton parcours et calculer la distance et l’allure. La position est lue uniquement pendant un enregistrement, app ouverte, jamais en arrière-plan. Les parcours sont stockés sur ton appareil ; ils ne sont pas inclus dans la sauvegarde cloud de KALYRA et ne sont envoyés ni à notre serveur, ni à l’IA, ni aux réseaux publicitaires. Tu peux supprimer les parcours un par un ou avec « Supprimer toutes les données ». Tu peux désactiver l’autorisation de localisation dans les réglages du téléphone à tout moment. Les données de ces sections peuvent être incluses dans la sauvegarde système de ton téléphone (Google ou iCloud).</p>
 <h2>3. Compte et connexion</h2>
 <p><strong>Compte anonyme :</strong> pour les fonctions d’IA et le statut Premium, l’app crée un identifiant utilisateur anonyme sur Supabase au premier lancement. Il ne contient ni nom ni e-mail.</p>
 <p><strong>Compte facultatif :</strong> si tu crées un compte ou te connectes, les éléments suivants sont liés à ton identifiant anonyme :</p>
@@ -411,30 +463,39 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <p><strong>Données utilisateur Google :</strong> l’utilisation par KALYRA des informations reçues des API Google, et leur transfert vers toute autre app, respecteront les <a href="https://developers.google.com/terms/api-services-user-data-policy">Règles relatives aux données utilisateur des services d’API Google</a>, y compris les exigences d’utilisation limitée. Nous ne vendons pas les données reçues de Google et ne les utilisons ni pour la publicité ni pour entraîner des modèles d’IA.</p>
 <p><strong>Déconnexion :</strong> ton compte et ta sauvegarde cloud restent sur le serveur ; les données du téléphone sont effacées.</p>
 <h2>4. Sauvegarde cloud (facultative)</h2>
-<p>Si tu as un compte et appuies sur « Sauvegarder maintenant », une copie des données de l’app (enregistrements de nutrition, poids, eau et activité, profil et réglages) est envoyée à notre serveur. Aucune sauvegarde n’est automatique. La sauvegarde est stockée chiffrée avec une clé propre à chaque utilisateur (AES-256-GCM) et n’est jamais conservée en clair dans la base de données. La clé de chiffrement est conservée sur notre serveur ; il ne s’agit donc pas d’un chiffrement de bout en bout. L’historique du capteur de pas n’est pas inclus. Une nouvelle sauvegarde remplace la précédente. La suppression du compte supprime aussi la sauvegarde.</p>
+<p>Si tu as un compte et appuies sur « Sauvegarder maintenant » ou actives la sauvegarde automatique, une copie des données de l’app (enregistrements de nutrition, poids, eau et activité, profil et réglages) est envoyée à notre serveur. La sauvegarde automatique n’est activée qu’avec ton accord ; elle a alors lieu quand tes saisies changent, au plus toutes les 6 heures, et tu peux la désactiver à tout moment dans Profil → Compte et sauvegarde. La sauvegarde est stockée chiffrée avec une clé propre à chaque utilisateur (AES-256-GCM) et n’est jamais conservée en clair dans la base de données. La clé de chiffrement est conservée sur notre serveur ; il ne s’agit donc pas d’un chiffrement de bout en bout. L’historique du capteur de pas n’est pas inclus. Une nouvelle sauvegarde remplace la précédente. La suppression du compte supprime aussi la sauvegarde. Si tu te connectes avec Apple, nous conservons sur notre serveur, sous forme chiffrée, un jeton d’actualisation fourni par Apple ; il sert uniquement à révoquer l’autorisation de connexion chez Apple lorsque tu supprimes ton compte, et il est supprimé avec celui-ci.</p>
 <h2>5. Fonctions d’IA (OpenAI)</h2>
 <p>La première fois que tu utilises les fonctions d’IA, l’app indique quelles données seront envoyées et demande ton consentement.</p>
 <p><strong>Analyse de repas par photo :</strong> la photo choisie (réduite) et la langue de l’app sont envoyées via notre serveur à OpenAI pour estimer les aliments et leurs valeurs nutritionnelles approximatives. Notre serveur ne conserve pas la photo.</p>
-<p><strong>Assistant nutrition IA :</strong> avec tes messages (les 16 derniers) et de courtes notes de conversation, nous envoyons : date et heure ; objectifs de calories, de macros et de repas ; repas du jour (nom, quantité, valeurs, heure) ; un résumé sur 7 jours ; eau, pas et activité ; poids actuel, cible et de départ, tes 20 dernières pesées, date cible et besoin énergétique estimé ; ton régime, tes allergies et ce que tu n’aimes pas ; l’estimation d’une photo que tu apportes dans la conversation. L’âge, la taille, le sexe et le nom ne sont pas envoyés comme champs (ils le sont si tu les écris). Notre serveur ne conserve pas le contenu de la conversation.</p>
+<p><strong>Assistant nutrition IA :</strong> avec tes messages (les 16 derniers) et de courtes notes de conversation, nous envoyons : date et heure ; objectifs de calories, de macros et de repas ; repas du jour (nom, quantité, valeurs, heure) ; un résumé sur 7 jours ; eau, pas et activité ; poids actuel, cible et de départ, tes 20 dernières pesées, date cible et besoin énergétique estimé ; ton régime, tes allergies et ce que tu n’aimes pas ; l’estimation d’une photo que tu apportes dans la conversation ; ton plan alimentaire, tes heures de jeûne et un jeûne en cours ; si « Réponses personnalisées » est activé, un court résumé de tes habitudes des 30 derniers jours (aliments que tu manges souvent, tes heures de repas habituelles) et les notes que tu as confirmées pour que KALYRA AI s’en souvienne (goûts, ce que tu n’aimes pas, allergies alimentaires, habitudes). Le résumé est calculé sur ton appareil à chaque message ; ton ancien journal n’est pas envoyé. Les notes ne sont ajoutées qu’avec ta confirmation, sont stockées sur ton appareil (et dans ta sauvegarde cloud si tu en fais une) et tu peux les voir et les supprimer dans Profil → « Ce que sait KALYRA AI », où tu peux aussi désactiver les réponses personnalisées. L’âge, la taille, le sexe et le nom ne sont pas envoyés comme champs (ils le sont si tu les écris). Notre serveur ne conserve pas le contenu de la conversation.</p>
 <p><strong>Saisie par texte :</strong> quand tu enregistres un repas en tapant, le texte est traité sur l’appareil. La saisie vocale utilise la dictée de ton clavier ; KALYRA n’utilise pas le micro.</p>
 <p>OpenAI traite ces données pour générer des réponses et, selon sa propre politique, conserve des journaux de détection des abus jusqu’à 30 jours par défaut (plus si la loi l’exige). Détails : <a href="https://openai.com/policies/privacy-policy">Politique de confidentialité d’OpenAI</a>.</p>
 <p><strong>Signaler une réponse de l’IA :</strong> si tu appuies sur « Signaler » sous une réponse de l’assistant IA, seuls le texte de cette réponse et la langue de l’app sont enregistrés sur notre serveur avec ton identifiant utilisateur anonyme ; tes propres messages ne sont pas envoyés. Seul le développeur examine les signalements, pour la modération du contenu. Ils sont supprimés quand tu supprimes ton compte.</p>
-<h2>6. Recherche d’aliments et codes-barres</h2>
+<h2>6. Amis et défis (facultatif)</h2>
+<p>Cette fonction est réservée aux utilisateurs qui ont créé un compte. Si tu crées un profil ami, le pseudo et l’icône choisis sont enregistrés sur notre serveur et visibles par tes amis. Les amitiés se créent avec un lien d’invitation, un code à 6 caractères ou un QR code ; il n’y a pas de recherche d’utilisateurs. Les codes d’invitation sont valables 7 jours.</p>
+<p>Le partage du résumé du jour est désactivé par défaut. Si tu l’actives, le résumé suivant pour aujourd’hui et hier est envoyé à notre serveur et seuls tes amis le voient : calories consommées et ton objectif calorique (ou, si tu préfères, seulement le pourcentage de l’objectif), protéines, eau et objectif d’eau, nombre de pas, si tu as saisi quelque chose ce jour-là et si tu as terminé ton jeûne. Le poids, la taille, l’âge, le poids cible, les noms des repas et des aliments, les notes et les discussions avec l’IA ne sont jamais partagés. Ce résumé est une donnée de santé ; il n’est partagé qu’avec ton consentement explicite et tu peux arrêter le partage à tout moment.</p>
+<p>Pendant un défi, seuls les points du jour sont visibles ; ils sont calculés sur le serveur à partir du résumé partagé.</p>
+<p>Dans les groupes d’amis (3 à 6 personnes), les membres voient le pseudo, l’icône et les points de course des autres ; ils n’ont pas besoin d’être amis entre eux. Le nom du groupe, les membres et les points du jour (0 ou 1 par jour) sont enregistrés sur notre serveur ; les points, environ 40 jours au maximum. Tu ne rejoins un groupe que si tu acceptes l’invitation et tu peux le quitter à tout moment.</p>
+<p>Tu peux masquer ton résumé à un ami, le retirer, le bloquer ou le signaler. Un signalement enregistre le motif choisi et les deux identifiants utilisateur, et n’est examiné que par le développeur.</p>
+<p>Notifications d’invitation : si tu actives « Me prévenir des invitations », l’identifiant de notification de ton téléphone (jeton push) et la langue de l’app sont enregistrés sur notre serveur. Quand tu reçois une invitation à un défi ou à un groupe, quand ton invitation est acceptée ou quand une course de groupe commence, une courte notification avec le pseudo de l’expéditeur ou le nom du groupe est envoyée à ton téléphone via Expo et le service de notification d’Apple ou de Google. Elle ne contient jamais de calories, de poids ni de repas. L’identifiant est supprimé quand tu désactives cette option ou te déconnectes.</p>
+<h2>7. Recherche d’aliments et codes-barres</h2>
 <p>Le texte recherché ou le code-barres scanné est envoyé à notre serveur, puis aux bases de données Open Food Facts et USDA FoodData Central ; ton identifiant de compte n’est pas transmis. Les images de produits sont chargées par ton appareil directement depuis les serveurs d’Open Food Facts, qui reçoivent donc des données de connexion comme ton adresse IP.</p>
-<h2>7. Abonnement (Premium)</h2>
+<h2>8. Abonnement (Premium)</h2>
 <p>Les achats se font via l’Apple App Store ou Google Play ; nous ne voyons jamais tes données de paiement. Le statut d’abonnement est géré avec RevenueCat, qui reçoit ton identifiant anonyme et traite l’historique d’achat, les paramètres régionaux et la devise. L’app n’envoie à RevenueCat ni nom, ni e-mail, ni identifiant publicitaire. Détails : <a href="https://www.revenuecat.com/privacy">Politique de confidentialité de RevenueCat</a>.</p>
-<h2>8. Publicité (Google AdMob)</h2>
+<h2>9. Publicité (Google AdMob)</h2>
 <p>La version gratuite affiche des publicités Google AdMob. AdMob peut collecter des données comme l’identifiant publicitaire (si ton appareil le permet), l’adresse IP, des informations sur l’appareil et l’utilisation pour diffuser et mesurer les publicités. Là où c’est requis (p. ex. UE/EEE et Royaume-Uni), ton consentement est demandé avant le chargement des publicités ; tu peux le modifier dans Profil → « Options de confidentialité des annonces ». Notre app n’ajoute aucune donnée de nutrition ou de santé aux demandes publicitaires. Les utilisateurs Premium ne voient pas de publicité. Détails : <a href="https://policies.google.com/technologies/partner-sites">Comment Google utilise les informations des applications qui utilisent ses services</a>.</p>
-<h2>9. Ce que notre serveur conserve et pendant combien de temps</h2>
+<h2>10. Ce que notre serveur conserve et pendant combien de temps</h2>
 <ul>
 <li>Identifiant anonyme et, le cas échéant, e-mail et identités de connexion liés : jusqu’à la suppression du compte.</li>
 <li>Statut Premium (expiration et source) et compteurs mensuels d’utilisation de l’IA : jusqu’à la suppression du compte.</li>
 <li>Horodatages des requêtes pour prévenir les abus : ceux de plus d’une heure sont supprimés lors de la prochaine utilisation de la même fonction, sinon conservés jusqu’à la suppression du compte.</li>
 <li>Sauvegarde cloud chiffrée (le cas échéant) : jusqu’à ce que tu supprimes la sauvegarde ou ton compte.</li>
+<li>Profil ami, amitiés, blocages et défis : jusqu’à ce que tu les supprimes ou supprimes ton compte. Résumés du jour : 9 jours maximum (les jours d’un défi en cours jusqu’à sa fin) ; supprimés quand tu désactives le partage. Codes d’invitation : valables 7 jours.</li>
+<li>Identifiant de notification (si les notifications d’invitation sont activées) : jusqu’à ce que tu les désactives, te déconnectes ou supprimes ton compte. Trace des notifications d’invitation envoyées (sans leur contenu) : environ 40 jours au maximum.</li>
 <li>Journaux techniques de l’hébergeur (p. ex. adresse IP) : une courte durée selon l’offre de l’hébergeur.</li>
 </ul>
 <p>Notre serveur et notre base de données sont hébergés dans la région UE de Supabase (Francfort, Allemagne).</p>
-<h2>10. Prestataires et transferts internationaux</h2>
+<h2>11. Prestataires et transferts internationaux</h2>
 <table>
 <tr><th>Prestataire</th><th>Finalité</th></tr>
 <tr><td>Supabase</td><td>Serveur, base de données, connexion, codes par e-mail (UE, Francfort)</td></tr>
@@ -442,22 +503,23 @@ window.addEventListener('hashchange',function(){show(pick())});})();
 <tr><td>RevenueCat</td><td>Gestion des abonnements</td></tr>
 <tr><td>Apple, Google</td><td>Boutique d’apps, paiement, connexion facultative</td></tr>
 <tr><td>Google AdMob</td><td>Publicité dans la version gratuite</td></tr>
+<tr><td>Expo</td><td>Envoi des notifications d’invitation</td></tr>
 <tr><td>Open Food Facts, USDA</td><td>Bases de données d’aliments et de codes-barres</td></tr>
 </table>
-<p>Les serveurs d’OpenAI, RevenueCat, Google et Apple peuvent se trouver hors de Turquie et de l’UE, y compris aux États-Unis. Seules les données nécessaires aux fonctions décrites leur sont envoyées.</p>
-<h2>11. Nous ne vendons pas tes données</h2>
+<p>Les serveurs d’OpenAI, RevenueCat, Expo, Google et Apple peuvent se trouver hors de Turquie et de l’UE, y compris aux États-Unis. Seules les données nécessaires aux fonctions décrites leur sont envoyées.</p>
+<h2>12. Nous ne vendons pas tes données</h2>
 <p>Nous ne vendons ni ne louons tes données personnelles. Nous n’utilisons pas les données de nutrition, de poids ou de santé pour la publicité ou le profilage.</p>
-<h2>12. Suppression</h2>
+<h2>13. Suppression</h2>
 <p>Profil → « Supprimer mon compte et mes données » supprime ton compte serveur et tous les enregistrements liés (statut Premium, compteurs d’utilisation, journaux de requêtes, sauvegarde cloud, e-mail et identités de connexion liés) ainsi que les données de ton appareil. Les enregistrements détenus par OpenAI, RevenueCat, les boutiques d’apps et la régie publicitaire ne sont pas supprimés par cette action ; leurs propres durées de conservation s’appliquent. Supprimer le compte n’annule pas l’abonnement ; annule-le séparément dans les réglages de la boutique. Si tu n’as pas accès à l’app : <a href="delete-account.html">page de suppression du compte</a>.</p>
-<h2>13. Tes droits</h2>
+<h2>14. Tes droits</h2>
 <p>Selon ton lieu de résidence (p. ex. RGPD dans l’UE, KVKK en Turquie), tu as le droit d’accéder à tes données, d’en demander la rectification ou l’effacement, de t’opposer au traitement et de retirer ton consentement. Comme la plupart de tes données sont uniquement sur ton appareil, tu peux les consulter, les modifier et les supprimer directement dans l’app. Pour retirer ton consentement à l’IA, cesse d’utiliser les fonctions d’IA ; tu peux modifier ton choix publicitaire dans Profil. Pour toute autre demande, écris à <a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a> ; nous répondons dans les délais légaux (un mois selon le RGPD, 30 jours selon la KVKK). Tu peux aussi saisir l’autorité de protection des données de ton pays.</p>
-<h2>14. Sécurité</h2>
+<h2>15. Sécurité</h2>
 <p>Les échanges entre l’app et notre serveur sont chiffrés en HTTPS. Les clés secrètes sont conservées uniquement sur le serveur. Les tables du serveur sont protégées par des règles d’accès au niveau des lignes. Aucun système n’est totalement sûr ; en cas de violation, nous la notifierons comme la loi l’exige.</p>
-<h2>15. Âge</h2>
+<h2>16. Âge</h2>
 <p>KALYRA est destinée aux utilisateurs de 18 ans et plus. Nous ne collectons pas sciemment de données d’enfants.</p>
-<h2>16. Modifications</h2>
+<h2>17. Modifications</h2>
 <p>Nous pouvons mettre à jour cette politique. Nous annoncerons les changements importants dans l’app ou sur cette page ; la date d’entrée en vigueur figure en haut.</p>
-<h2>17. Contact</h2>
+<h2>18. Contact</h2>
 <p><a class="contact-email" href="mailto:primestudios.support@gmail.com">primestudios.support@gmail.com</a></p>
 </article>
 </div></main>
